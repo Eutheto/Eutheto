@@ -150,6 +150,7 @@ async function activeRenderer(context, root, previous) {
   const deadline = Date.now() + 30_000;
   let worker;
   let initialTicks;
+  let originalParent;
   while (Date.now() < deadline) {
     worker ??= await findWorker(root, previous);
     if (worker) {
@@ -158,11 +159,22 @@ async function activeRenderer(context, root, previous) {
         current && current.startTicks === worker.startTicks && current.state !== "Z",
         "PDF renderer exited before active-render evidence could be established",
       );
+      assert.equal(current.parentPid, worker.parentPid, "PDF renderer parent changed");
+      if (!originalParent) {
+        originalParent = await processStat(worker.parentPid);
+        assert(
+          originalParent && originalParent.state !== "Z",
+          "PDF parent application must still be alive",
+        );
+      }
       if (await hasLifeline(worker.pid)) {
         initialTicks ??= current.cpuTicks;
         if (current.cpuTicks > initialTicks) {
           const parent = await processStat(current.parentPid);
-          assert(parent && parent.state !== "Z", "PDF parent application must still be alive");
+          assert(
+            parent && parent.state !== "Z" && parent.startTicks === originalParent.startTicks,
+            "PDF parent process identity changed",
+          );
           assert.equal(
             await readlink(`/proc/${current.parentPid}/exe`),
             await realpath(context.application),

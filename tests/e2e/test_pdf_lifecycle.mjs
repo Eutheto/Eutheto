@@ -47,9 +47,12 @@ async function observe({
   pending = true,
   advancing = true,
   exited = false,
+  reparented = false,
+  parentReused = false,
 } = {}) {
   let clock = 0;
   let sample = 0;
+  let parentSample = 0;
   const worker = {
     pid: "13",
     parentPid: 12,
@@ -64,16 +67,21 @@ async function observe({
       Date: { now: () => (clock += 1_000) },
       pause: async () => {},
       findWorker: async () => worker,
-      processStat: async (pid) =>
-        pid === 12
-          ? { state: "S", startTicks: "2" }
-          : exited
-            ? null
-            : {
-                ...worker,
-                state: "R",
-                cpuTicks: BigInt(advancing ? sample++ : 0),
-              },
+      processStat: async (pid) => {
+        if (pid === 12 || pid === 14)
+          return {
+            state: "S",
+            startTicks: parentReused && parentSample++ > 0 ? "3" : "2",
+          };
+        return exited
+          ? null
+          : {
+              ...worker,
+              parentPid: reparented && sample > 0 ? 14 : 12,
+              state: "R",
+              cpuTicks: BigInt(advancing ? sample++ : 0),
+            };
+      },
       hasLifeline: async () => lifeline,
       readlink: async () => "/fixture/eutheto-desktop",
       realpath: async (value) => value,
@@ -105,6 +113,14 @@ await assert.rejects(
 await assert.rejects(
   observe({ exited: true }),
   /renderer exited before active-render evidence/u,
+);
+await assert.rejects(
+  observe({ reparented: true }),
+  /PDF renderer parent changed/u,
+);
+await assert.rejects(
+  observe({ parentReused: true }),
+  /PDF parent process identity changed/u,
 );
 console.log(
   "PDF process identity and active-render cancellation admission checks passed",
