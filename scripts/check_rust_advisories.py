@@ -13,7 +13,8 @@ import tomllib
 
 ROOT = Path(__file__).resolve().parents[1]
 APPROVED_AT = datetime(2026, 11, 26, 6, 38, 18, tzinfo=timezone.utc)
-EXPIRY = datetime(2026, 12, 17, tzinfo=timezone.utc)  # Exclusive UTC cutoff.
+PDF_EXPIRY = datetime(2027, 1, 1, 6, tzinfo=timezone.utc)  # January 1 midnight Central.
+CHRONO_EXPIRY = datetime(2026, 12, 17, tzinfo=timezone.utc)  # Unchanged, exclusive.
 SOURCE = "registry+https://github.com/rust-lang/crates.io-index"
 # Owner: Phase07maintainer. Re-review conditions are in CONTRIBUTING.md.
 MAINTENANCE = {
@@ -24,7 +25,7 @@ MAINTENANCE = {
     "RUSTSEC-2024-0449": ("unsafe-libyaml", "0.2.11", "673aac59facbab8a9007c7f6108d11f63b603f7cabff99fabf650fea5c32b861"),
     "RUSTSEC-2024-0320": ("yaml-rust", "0.4.5", "56c1936c4cc7a1c9ab21a1ebb602eb942ba868cbd44a99cb7cdc5892335e1c85"),
 }
-# Separate lockfile-only decision. Both reviewed windows end at EXPIRY.
+# Separate lockfile-only decision; not covered by the PDF extension.
 CHRONO_ID = "RUSTSEC-2026-0543"
 REVIEWED = {**MAINTENANCE, CHRONO_ID: (
     "chrono", "0.4.45", "1aa79e62e7697b8e29b513a68abacf485adcd1fe8284a4316c5ae868e6633327",
@@ -54,11 +55,17 @@ def matches(package, expected):
             package.get("checksum")) == (name, version, SOURCE, checksum)
 
 
-def check_scope(lock, ignored, now):
+def check_pdf_window(now):
     if now < APPROVED_AT:
         raise ValueError("Phase 07 reviewed window has not started")
-    if now >= EXPIRY:
-        raise ValueError(f"Phase 07 maintenance dispositions expired at {EXPIRY.isoformat()}; no automatic renewal")
+    if now >= PDF_EXPIRY:
+        raise ValueError(f"Phase 07 PDF dispositions expired at {PDF_EXPIRY.isoformat()}; no automatic renewal")
+
+
+def check_scope(lock, ignored, now):
+    check_pdf_window(now)
+    if now >= CHRONO_EXPIRY:
+        raise ValueError(f"Chrono lockfile-only disposition expired at {CHRONO_EXPIRY.isoformat()}; no automatic renewal")
     if PROTECTED & ignored or not MAINTENANCE.keys() <= ignored:
         raise ValueError("deny.toml must contain the six approved maintenance IDs and no protected vulnerability IDs")
     check_ignored_ids(ignored)
@@ -144,7 +151,7 @@ def main():
     except (OSError, subprocess.CalledProcessError, ValueError, KeyError, TypeError) as error:
         print(f"Rust advisory gate failed: {error}", file=sys.stderr)
         return 1
-    print(f"Rust advisory gate: reviewed PDF and lockfile-only dispositions expire at {EXPIRY.isoformat()}")
+    print(f"Rust advisory gate: PDF dispositions expire at {PDF_EXPIRY.isoformat()}; Chrono expires at {CHRONO_EXPIRY.isoformat()}")
     return 0
 
 

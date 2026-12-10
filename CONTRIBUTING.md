@@ -61,8 +61,11 @@ Report exactly what you ran and what it proved. A build does not prove product a
 
 Owner **Phase07maintainer** approved only the six exact informational
 `unmaintained` notices below on **2026-11-26 at 06:38:18 UTC**. Review them on
-**2026-12-10 UTC**. This window expires at **2026-12-17 00:00 UTC exclusive**,
-with **no automatic renewal**. Chrono has a separate lockfile-only decision below. The separate
+**2026-12-10 UTC**. At that review the maintainer extended only these six
+notices to **2027-01-01 06:00 UTC exclusive** (January 1 at midnight Central),
+with **no automatic renewal**. Recheck the migration before that cutoff.
+Chrono's separate lockfile-only cutoff is unchanged; its expiry still blocks the
+canonical gate. The separate
 Tauri/GTK review remains on hold and its November 30 guard still applies.
 [Maintainer decision](https://github.com/Eutheto/Eutheto/pull/103#issuecomment-7184628514). These are maintenance-risk dispositions, not vulnerability exemptions.
 

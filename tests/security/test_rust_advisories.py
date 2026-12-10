@@ -47,7 +47,17 @@ class AdvisoryGateTests(unittest.TestCase):
         for instant in (approved, cutoff - tick):
             gate.check_scope(self.lock, self.ignored, instant)
         for instant in (cutoff, cutoff + tick):
-            with self.subTest(instant=instant), self.assertRaisesRegex(ValueError, "expired"):
+            with self.subTest(instant=instant), self.assertRaisesRegex(ValueError, "Chrono.*expired"):
+                gate.check_scope(self.lock, self.ignored, instant)
+
+    def test_pdf_extension_does_not_extend_the_chrono_gate(self):
+        cutoff = datetime(2027, 1, 1, 6, tzinfo=timezone.utc)
+        tick = timedelta(microseconds=1)
+        gate.check_pdf_window(cutoff - tick)
+        with self.assertRaisesRegex(ValueError, "Chrono.*expired"):
+            gate.check_scope(self.lock, self.ignored, cutoff - tick)
+        for instant in (cutoff, cutoff + tick):
+            with self.subTest(instant=instant), self.assertRaisesRegex(ValueError, "PDF dispositions expired"):
                 gate.check_scope(self.lock, self.ignored, instant)
 
     def test_every_exact_package_identity_is_required(self):
