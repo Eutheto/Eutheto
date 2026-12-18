@@ -188,6 +188,26 @@ async function activeRenderer(context, root, previous) {
             true,
             "PDF preview must still be pending at active-render observation",
           );
+          // Recheck after the native await; these remain sequential observations.
+          const observedWorker = await processStat(worker.pid);
+          assert(
+            observedWorker &&
+              observedWorker.startTicks === worker.startTicks &&
+              observedWorker.state !== "Z",
+            "PDF renderer exited before active-render evidence could be established",
+          );
+          assert.equal(
+            observedWorker.parentPid,
+            worker.parentPid,
+            "PDF renderer parent changed",
+          );
+          const observedParent = await processStat(worker.parentPid);
+          assert(
+            observedParent &&
+              observedParent.state !== "Z" &&
+              observedParent.startTicks === originalParent.startTicks,
+            "PDF parent process identity changed",
+          );
           return {
             pid: worker.pid,
             parentPid: current.parentPid,
