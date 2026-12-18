@@ -47,9 +47,14 @@ async function observe({
   pending = true,
   advancing = true,
   exited = false,
+  reparented = false,
+  parentReused = false,
+  whilePending = {},
 } = {}) {
   let clock = 0;
   let sample = 0;
+  let parentSample = 0;
+  let pendingEvaluated = false;
   const worker = {
     pid: "13",
     parentPid: 12,
@@ -64,24 +69,39 @@ async function observe({
       Date: { now: () => (clock += 1_000) },
       pause: async () => {},
       findWorker: async () => worker,
-      processStat: async (pid) =>
-        pid === 12
-          ? { state: "S", startTicks: "2" }
-          : exited
+      processStat: async (pid) => {
+        const change = pendingEvaluated ? whilePending : {};
+        if (pid === 12 || pid === 14)
+          return change.parent === null
             ? null
             : {
-                ...worker,
-                state: "R",
-                cpuTicks: BigInt(advancing ? sample++ : 0),
-              },
+                state: "S",
+                startTicks: parentReused && parentSample++ > 0 ? "3" : "2",
+                ...change.parent,
+              };
+        return exited || change.worker === null
+          ? null
+          : {
+              ...worker,
+              parentPid: reparented && sample > 0 ? 14 : 12,
+              state: "R",
+              cpuTicks: BigInt(advancing ? sample++ : 0),
+              ...change.worker,
+            };
+      },
       hasLifeline: async () => lifeline,
       readlink: async () => "/fixture/eutheto-desktop",
       realpath: async (value) => value,
       context: {
         application: "/fixture/eutheto-desktop",
         sessionId: "fixture",
-        evaluate: async (_session, script) =>
-          script.includes("=== 'pending'") ? pending : { status: "fulfilled" },
+        evaluate: async (_session, script) => {
+          if (script.includes("=== 'pending'")) {
+            pendingEvaluated = true;
+            return pending;
+          }
+          return { status: "fulfilled" };
+        },
       },
     },
   );
@@ -106,6 +126,53 @@ await assert.rejects(
   observe({ exited: true }),
   /renderer exited before active-render evidence/u,
 );
+await assert.rejects(
+  observe({ reparented: true }),
+  /PDF renderer parent changed/u,
+);
+await assert.rejects(
+  observe({ parentReused: true }),
+  /PDF parent process identity changed/u,
+);
+for (const [name, whilePending, error] of [
+  [
+    "worker gone",
+    { worker: null },
+    /renderer exited before active-render evidence/u,
+  ],
+  [
+    "worker replaced",
+    { worker: { startTicks: "4" } },
+    /renderer exited before active-render evidence/u,
+  ],
+  [
+    "worker zombie",
+    { worker: { state: "Z" } },
+    /renderer exited before active-render evidence/u,
+  ],
+  [
+    "worker reparented",
+    { worker: { parentPid: 14 } },
+    /PDF renderer parent changed/u,
+  ],
+  ["parent gone", { parent: null }, /PDF parent process identity changed/u],
+  [
+    "parent reused",
+    { parent: { startTicks: "3" } },
+    /PDF parent process identity changed/u,
+  ],
+  [
+    "parent zombie",
+    { parent: { state: "Z" } },
+    /PDF parent process identity changed/u,
+  ],
+]) {
+  await assert.rejects(
+    observe({ whilePending }),
+    error,
+    `${name} during pending probe`,
+  );
+}
 console.log(
   "PDF process identity and active-render cancellation admission checks passed",
 );
