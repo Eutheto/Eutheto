@@ -34,25 +34,25 @@
     {
       "ecosystem": "cargo",
       "name": "alloc-no-stdlib",
-      "version": "2.0.4",
+      "version": "3.0.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "cc7bb162ec39d46ab1ca8c77bf72e890535becd1751bb45f64c597edb4c8c6b3"
+        "value": "c2fb6cfd47bf496ff64095c20eaba0c201404ee38714d4142fcfa1dc334fcc7a"
       }
     },
     {
       "ecosystem": "cargo",
       "name": "alloc-stdlib",
-      "version": "0.2.4",
+      "version": "0.3.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "0e76a019e91224d279006ff972f1e984179a6e9feb050adba6ce8274aef23195"
+        "value": "0b5c1865780388bfa186411ab5f247819487fc4864c6e9c3106611fa347586e1"
       }
     },
     {
@@ -405,6 +405,18 @@
     },
     {
       "ecosystem": "cargo",
+      "name": "block-buffer",
+      "version": "0.12.3",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "43e7eabd7bc4da18c621ff9b7b3c6709f373bc4894616cdc37a72d4cf98b5e88"
+      }
+    },
+    {
+      "ecosystem": "cargo",
       "name": "block2",
       "version": "0.6.2",
       "kind": "dependency",
@@ -442,25 +454,25 @@
     {
       "ecosystem": "cargo",
       "name": "brotli",
-      "version": "8.0.4",
+      "version": "9.1.6",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "5cc91aac060a7a1e25823bdccbfb6af1875b88f17c6daac97894eed8207166b3"
+        "value": "3f0a0059e8bade81e72d4f7f1c4a13f23b8463f325e2c847b0eb144fd795d8d2"
       }
     },
     {
       "ecosystem": "cargo",
       "name": "brotli-decompressor",
-      "version": "5.0.3",
+      "version": "6.4.2",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "3a32acac15fe1967bc3986b2a6347dffc965602354ea6f450ad07e8bfd253583"
+        "value": "968e28b51837a735d00f25c8d10cca6ab376cec4813a65bb8eab1bbce97502c2"
       }
     },
     {
@@ -622,13 +634,13 @@
     {
       "ecosystem": "cargo",
       "name": "cargo_toml",
-      "version": "0.22.3",
+      "version": "1.0.1",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "374b7c592d9c00c1f4972ea58390ac6b18cbb6ab79011f3bdc90a0b82ca06b77"
+        "value": "82f4b26e751e711a5302649417f2da046dce6391b2ea30a4820f37462314f0b9"
       }
     },
     {
@@ -658,13 +670,13 @@
     {
       "ecosystem": "cargo",
       "name": "cfb",
-      "version": "0.7.3",
+      "version": "0.14.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "d38f2da7a0a2c4ccf0065be06397cc26a81f4e528be095826eee9d4adbb8c60f"
+        "value": "a347dcabdae9c31b0825fd6a8bed285ec9c2acb89c47827126d52fa4f59cece3"
       }
     },
     {
@@ -941,6 +953,18 @@
     },
     {
       "ecosystem": "cargo",
+      "name": "const-oid",
+      "version": "0.10.3",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "be95d4a884358a21a199689323c29e9256b4a1b315e22f183d155422041d3a9a"
+      }
+    },
+    {
+      "ecosystem": "cargo",
       "name": "constant_time_eq",
       "version": "0.4.2",
       "kind": "dependency",
@@ -1145,26 +1169,50 @@
     },
     {
       "ecosystem": "cargo",
-      "name": "cssparser",
-      "version": "0.36.0",
+      "name": "crypto-common",
+      "version": "0.2.2",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "dae61cf9c0abb83bd659dab65b7e4e38d8236824c85f0f804f173567bda257d2"
+        "value": "ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "cssparser",
+      "version": "0.37.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "8c9cdaae01d5ed7882b04d795e7f752f46ff52d2fa3b50a20d28c464510bba98"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "cssparser",
+      "version": "0.38.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "11119743ad110e8c1bdccd930d7f5c30c99e5fc76a7b63ec9807e84eef0c5f59"
       }
     },
     {
       "ecosystem": "cargo",
       "name": "cssparser-macros",
-      "version": "0.6.1",
+      "version": "0.7.1",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "13b588ba4ac1a99f7f2964d24b3d896ddc6bf847ee3855dbd4366f058cfcd331"
+        "value": "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a"
       }
     },
     {
@@ -1194,25 +1242,13 @@
     {
       "ecosystem": "cargo",
       "name": "ctor",
-      "version": "0.8.0",
+      "version": "1.0.15",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "352d39c2f7bef1d6ad73db6f5160efcaed66d94ef8c6c573a8410c00bf909a98"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "ctor-proc-macro",
-      "version": "0.0.7",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "52560adf09603e58c9a7ee1fe1dcb95a16927b17c127f0ac02d6e768a0e25bc1"
+        "value": "634fddd2efdd9320b175eef51a91fa8c787e76f8f848024daf372cf4fd286392"
       }
     },
     {
@@ -1361,14 +1397,14 @@
     },
     {
       "ecosystem": "cargo",
-      "name": "dirs",
-      "version": "6.0.0",
+      "name": "digest",
+      "version": "0.11.3",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "c3e8aa94d75141228480295a7d0e7feb620b1a5ad9f12bc40be62411e38cce4e"
+        "value": "f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2"
       }
     },
     {
@@ -1446,13 +1482,25 @@
     {
       "ecosystem": "cargo",
       "name": "dom_query",
-      "version": "0.27.0",
+      "version": "0.28.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "521e380c0c8afb8d9a1e83a1822ee03556fc3e3e7dbc1fd30be14e37f9cb3f89"
+        "value": "fac5fca71e65e94cc718a6e2af65d6e0f9c6027751c2aa562fbb5087fda639bc"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "dom_query",
+      "version": "0.30.1",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "8e6286eca0cd183d236fad42b846e59e925d6cba6e948173d0b2335531346c94"
       }
     },
     {
@@ -1489,30 +1537,6 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "cd1511a7b6a56299bd043a9c167a6d2bfb37bf84a6dfceaba651168adfb43c87"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "dtor",
-      "version": "0.3.0",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "f1057d6c64987086ff8ed0fd3fbf377a6b7d205cc7715868cd401705f715cbe4"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "dtor-proc-macro",
-      "version": "0.0.6",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "f678cf4a922c215c63e0de95eb1ff08a958a81d47e485cf9da1e27bf6305cfa5"
       }
     },
     {
@@ -1914,13 +1938,13 @@
     {
       "ecosystem": "cargo",
       "name": "field-offset",
-      "version": "0.3.6",
+      "version": "0.3.8",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "38e2275cc4e4fc009b0669731a1e5ab7ebf11f469eaede2bab9309a5b4d6057f"
+        "value": "ad8997c5852f91b33ca373ba3682ce7bb3f17e42f92b801a138cd9ecec0b596c"
       }
     },
     {
@@ -2754,13 +2778,25 @@
     {
       "ecosystem": "cargo",
       "name": "html5ever",
-      "version": "0.38.0",
+      "version": "0.39.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "1054432bae2f14e0061e33d23402fbaa67a921d319d56adc6bcf887ddad1cbc2"
+        "value": "46a1761807faccc9a19e86944bbf40610014066306f96edcdedc2fb714bcb7b8"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "html5ever",
+      "version": "0.40.1",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "456a1a377e608e555d22ddab27ac0114bc7a7b4199078108e34c2aeae6c9b130"
       }
     },
     {
@@ -2809,6 +2845,18 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "6dbf3de79e51f3d586ab4cb9d5c3e2c14aa28ed23d180cf89b4df0454a69cc87"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "hybrid-array",
+      "version": "0.4.16",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "bddab54b28b8a2c2c8b5c976a5a325b3f166910cf5b0f64f0a415e9317072a89"
       }
     },
     {
@@ -2886,13 +2934,13 @@
     {
       "ecosystem": "cargo",
       "name": "ico",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "3e795dff5605e0f04bff85ca41b51a96b83e80b281e96231bcaaf1ac35103371"
+        "value": "d75e94d66081e4d8dcd098bd8dc5254800fea14a26389b298410158d834de167"
       }
     },
     {
@@ -3197,6 +3245,18 @@
     },
     {
       "ecosystem": "cargo",
+      "name": "infer",
+      "version": "0.22.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "f4200d433cbd5178df7797c9c2e75b348b728e39631cf14520d1e2fc424201f4"
+      }
+    },
+    {
+      "ecosystem": "cargo",
       "name": "ipnet",
       "version": "2.12.1",
       "kind": "dependency",
@@ -3402,25 +3462,25 @@
     {
       "ecosystem": "cargo",
       "name": "json-patch",
-      "version": "3.0.1",
+      "version": "4.2.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "863726d7afb6bc2590eeff7135d923545e5e964f004c2ccf8716c25e70a86f08"
+        "value": "7421438de105a0827e44fadd05377727847d717c80ce29a229f85fd04c427b72"
       }
     },
     {
       "ecosystem": "cargo",
       "name": "jsonptr",
-      "version": "0.6.3",
+      "version": "0.7.1",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "5dea2b27dd239b2556ed7a25ba842fe47fd602e7fc7433c2a8d6106d4d9edd70"
+        "value": "a5a3cc660ba5d72bce0b3bb295bf20847ccbb40fd423f3f05b61273672e561fe"
       }
     },
     {
@@ -3438,13 +3498,13 @@
     {
       "ecosystem": "cargo",
       "name": "keyboard-types",
-      "version": "0.7.0",
+      "version": "0.8.3",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "b750dcadc39a09dbadd74e118f6dd6598df77fa01df0cfcdc52c28dece74528a"
+        "value": "0fbe853b403ae61a04233030ae8a79d94975281ed9770a1f9e246732b534b28d"
       }
     },
     {
@@ -3593,6 +3653,18 @@
     },
     {
       "ecosystem": "cargo",
+      "name": "link-section",
+      "version": "0.19.5",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "91d3c7928816ab9ebef4682f0ade7e64c74f0ecd50428cef4eeaa5aa62155307"
+      }
+    },
+    {
+      "ecosystem": "cargo",
       "name": "linked-hash-map",
       "version": "0.5.6",
       "kind": "dependency",
@@ -3666,13 +3738,25 @@
     {
       "ecosystem": "cargo",
       "name": "markup5ever",
-      "version": "0.38.0",
+      "version": "0.39.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "8983d30f2915feeaaab2d6babdd6bc7e9ed1a00b66b5e6d74df19aa9c0e91862"
+        "value": "7122d987ec5f704ee56f6e5b41a7d93722e9aae27ae07cafa4036c4d3f9757de"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "markup5ever",
+      "version": "0.40.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "0ab3dc68ac4a0f5719e560136778c1ee716e296030d75dbd4484e37e39e3a842"
       }
     },
     {
@@ -3774,13 +3858,13 @@
     {
       "ecosystem": "cargo",
       "name": "muda",
-      "version": "0.19.3",
+      "version": "0.20.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "1dd04e60bc0b07438a6771710ee1698f98f6ebbc7f89b61264af1563b8aeb878"
+        "value": "cca139e57da4383727f189e43e66e84fa372347027fc996f9f1a007ec0a37996"
       }
     },
     {
@@ -3817,6 +3901,18 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "c3f42e7bbe13d351b6bead8286a43aac9534b82bd3cc43e47037f012ebfd62d4"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "ndk-context",
+      "version": "0.1.1",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "27b02d87554356db9e9a873add8782d4ea6e3e58ea071a9adb9a2e8ddb884a8b"
       }
     },
     {
@@ -4337,6 +4433,18 @@
     },
     {
       "ecosystem": "cargo",
+      "name": "phf",
+      "version": "0.14.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "010378780309880b08997fae13be7834dba947d36393bd372f2b1556deb2a2f6"
+      }
+    },
+    {
+      "ecosystem": "cargo",
       "name": "phf_codegen",
       "version": "0.13.1",
       "kind": "dependency",
@@ -4345,6 +4453,18 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "49aa7f9d80421bca176ca8dbfebe668cc7a2684708594ec9f3c0db0805d5d6e1"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "phf_codegen",
+      "version": "0.14.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "41b585a510fb76fdebead6897982ef2a03a21d8e6cbcca904999742a4afc6ffe"
       }
     },
     {
@@ -4361,6 +4481,18 @@
     },
     {
       "ecosystem": "cargo",
+      "name": "phf_generator",
+      "version": "0.14.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "aeb62e0959d5a1bebc965f4d15d9e2b7cea002b6b0f5ba8cde6cc26738467100"
+      }
+    },
+    {
+      "ecosystem": "cargo",
       "name": "phf_macros",
       "version": "0.13.1",
       "kind": "dependency",
@@ -4373,6 +4505,18 @@
     },
     {
       "ecosystem": "cargo",
+      "name": "phf_macros",
+      "version": "0.14.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "5fa8d0ca26d424d27630da600c6624696e7dec8bf7b3b492b383c5dc49e5e085"
+      }
+    },
+    {
+      "ecosystem": "cargo",
       "name": "phf_shared",
       "version": "0.13.1",
       "kind": "dependency",
@@ -4381,6 +4525,18 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "e57fef6bc5981e38c2ce2d63bfa546861309f875b8a75f092d1d54ae2d64f266"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "phf_shared",
+      "version": "0.14.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "c6fd9027e2d9319be6349febd1db4e8d02aa544921200c9b777720ac34a3aa89"
       }
     },
     {
@@ -4410,13 +4566,13 @@
     {
       "ecosystem": "cargo",
       "name": "pin-project-lite",
-      "version": "0.2.17",
+      "version": "0.2.19",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd"
+        "value": "f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe"
       }
     },
     {
@@ -4441,18 +4597,6 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "7da1d65da6dd5d1e44199ac0f58712d241c0f439f80adea8924d832384087f85"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "png",
-      "version": "0.17.16",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "82151a2fc869e011c153adc57cf2789ccb8d9906ce52c0b39a6b5697749d7526"
       }
     },
     {
@@ -5310,13 +5454,25 @@
     {
       "ecosystem": "cargo",
       "name": "selectors",
-      "version": "0.36.1",
+      "version": "0.38.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "c5d9c0c92a92d33f08817311cf3f2c29a3538a8240e94a6a3c622ce652d7e00c"
+        "value": "8adfa1c298912827b8a28b223b3b874357397ae706e6190acd9bf28cee99114d"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "selectors",
+      "version": "0.41.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "8322aebea94a6cc288ff884e8a49bdbceef60206c400c6c46d22e62fc4fd91a6"
       }
     },
     {
@@ -5334,13 +5490,13 @@
     {
       "ecosystem": "cargo",
       "name": "serde",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
+        "value": "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9"
       }
     },
     {
@@ -5358,25 +5514,25 @@
     {
       "ecosystem": "cargo",
       "name": "serde_core",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48"
+        "value": "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
       }
     },
     {
       "ecosystem": "cargo",
       "name": "serde_derive",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
+        "value": "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
       }
     },
     {
@@ -5394,13 +5550,13 @@
     {
       "ecosystem": "cargo",
       "name": "serde_json",
-      "version": "1.0.154",
+      "version": "1.0.157",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+        "value": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
       }
     },
     {
@@ -5525,6 +5681,18 @@
     },
     {
       "ecosystem": "cargo",
+      "name": "servo_arc",
+      "version": "0.5.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "b4eceb519ec34d8290aaf6e46f435102f2bfa63f22b05a144fb16ab266d3b198"
+      }
+    },
+    {
+      "ecosystem": "cargo",
       "name": "sha2",
       "version": "0.10.9",
       "kind": "dependency",
@@ -5533,6 +5701,18 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "a7507d819769d01a365ab707794a4084392c824f54a7a6a7862f8c3d0892b283"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "sha2",
+      "version": "0.11.3",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
       }
     },
     {
@@ -5741,6 +5921,18 @@
     },
     {
       "ecosystem": "cargo",
+      "name": "static_vcruntime",
+      "version": "3.0.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "ff7589a1859b09232522bb9edf076ca7fcf14ded96685d3fa629db73023ffbb7"
+      }
+    },
+    {
+      "ecosystem": "cargo",
       "name": "strict-num",
       "version": "0.1.1",
       "kind": "dependency",
@@ -5754,6 +5946,18 @@
     {
       "ecosystem": "cargo",
       "name": "string_cache",
+      "version": "0.11.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "ffa8a5dbe8b3f0bbe29d4c3225daafaeead63afdc1b65fc4c01a1384166038e6"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "string_cache",
       "version": "0.9.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
@@ -5761,6 +5965,18 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "a18596f8c785a729f2819c0f6a7eae6ebeebdfffbfe4214ae6b087f690e31901"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "string_cache_codegen",
+      "version": "0.11.2",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "928dcdf75e47626b3617a976ec205d9f057584c371c1f23b782129268d0e6edc"
       }
     },
     {
@@ -5838,13 +6054,13 @@
     {
       "ecosystem": "cargo",
       "name": "swift-rs",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "e45c444e496845d3f2a351146bff59aae4975b2280238df1dfaa0c7d1846f38e"
+        "value": "cefd87076fd385308ee4aff597256c902f1fbb4d031de1558efc12f8ffefadd9"
       }
     },
     {
@@ -5934,13 +6150,13 @@
     {
       "ecosystem": "cargo",
       "name": "tao",
-      "version": "0.35.3",
+      "version": "0.37.3",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "d1c93047acf68669466a34690ac58cca7010bd1b201e1ec86f1fd0a75d3dd4a9"
+        "value": "02ca9c0ce2a2fd70dc4ef4449ca5e8d30e6fa0db111cd8008594602a06a68371"
       }
     },
     {
@@ -5970,49 +6186,49 @@
     {
       "ecosystem": "cargo",
       "name": "tauri",
-      "version": "2.11.6",
+      "version": "2.12.7",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "6fa5bacdb9bbad5954af3d1bd6cf6ae9192cab1b2e270f4a07f904610b9e85f4"
+        "value": "30fbfbb9dc9a2697b0e96d909ddc295fb18d2d82a58ed542ab8d9eba2edbe6da"
       }
     },
     {
       "ecosystem": "cargo",
       "name": "tauri-build",
-      "version": "2.6.3",
+      "version": "2.7.6",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "bc9ce40b16101cb6ea63d3e221567affd1c3a9205f95d7bc574941a10636b632"
+        "value": "73d80784e874fa117b9b00a6680cf2f9b8a51bbd14406bea980cf8f328b00646"
       }
     },
     {
       "ecosystem": "cargo",
       "name": "tauri-codegen",
-      "version": "2.6.3",
+      "version": "2.7.6",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "08279169ff42f8fc45a1dbc9dcae888893ba95288142e5880c59b93a26d2cfc5"
+        "value": "c5dc6caab4da5646f57648f39b794bae118f0dd4a4305eeb8c892966171f4852"
       }
     },
     {
       "ecosystem": "cargo",
       "name": "tauri-macros",
-      "version": "2.6.3",
+      "version": "2.7.6",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "e8b394794f399a421811d06966343e7933fcae92d59f5180b9388d1174497a45"
+        "value": "2831c5da8603a96b1efc0b650c2cb6decc69b6cda257d815fe70c7f5be53818e"
       }
     },
     {
@@ -6054,37 +6270,37 @@
     {
       "ecosystem": "cargo",
       "name": "tauri-runtime",
-      "version": "2.11.3",
+      "version": "2.12.4",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "b0b4bc95aed361b0019067d189a1174a603d460d0f6c72606512d59fc9c12ec8"
+        "value": "60c2b14bd5265b63993cdc34ad526fb836e0fd0cf64a4634a895db0784844d5e"
       }
     },
     {
       "ecosystem": "cargo",
       "name": "tauri-runtime-wry",
-      "version": "2.11.4",
+      "version": "2.12.5",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "4e6fac707727b7a2f48e4ded90976324267371073edbb415ffb73bb0458d203f"
+        "value": "b8c14a025255cc9816d401635035075b09b6cc9973b7b8fd7b8fcb8753f30f92"
       }
     },
     {
       "ecosystem": "cargo",
       "name": "tauri-utils",
-      "version": "2.9.3",
+      "version": "2.10.4",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "3e176a18e67764923c4f1ce66f25ae4abe5f688384d5eb1a0fa6c77f3d90f887"
+        "value": "28d1d33d4453c5df0bf1672dbc7ada69d8ed74f56a4316d964a4aa73d4ecd3ad"
       }
     },
     {
@@ -6330,18 +6546,6 @@
     {
       "ecosystem": "cargo",
       "name": "toml",
-      "version": "0.9.12+spec-1.1.0",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "cf92845e79fc2e2def6a5d828f0801e29a2f8acc037becc5ab08595c7d5e9863"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "toml",
       "version": "1.1.4+spec-1.1.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
@@ -6361,18 +6565,6 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "7cda73e2f1397b1262d6dfdcef8aafae14d1de7748d66822d3bfeeb6d03e5e4b"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "toml_datetime",
-      "version": "0.7.5+spec-1.1.0",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "92e1cfed4a3038bc5a127e35a2d360f145e1f4b971b551a2ba5fd7aedf7e1347"
       }
     },
     {
@@ -6522,13 +6714,13 @@
     {
       "ecosystem": "cargo",
       "name": "tray-icon",
-      "version": "0.24.2",
+      "version": "0.25.1",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "045979e3f037cd18ad1cb2a419dfda133c5c29c9f3453370079f2255d46c257e"
+        "value": "b2b9c52859a94554803ccd4a24b98f74148ebc73b90676d783f3490b1bff9d72"
       }
     },
     {
@@ -6785,42 +6977,6 @@
     },
     {
       "ecosystem": "cargo",
-      "name": "unic-char-property",
-      "version": "0.9.0",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "a8c57a407d9b6fa02b4795eb81c5b6652060a15a7903ea981f3d723e6c0be221"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "unic-char-range",
-      "version": "0.9.0",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "0398022d5f700414f6b899e10b8348231abf9173fa93144cbc1a43b9793c1fbc"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "unic-common",
-      "version": "0.9.0",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "80d7ff825a6a654ee85a63e80f92f054f904f21e7d12da4e22f9834a4aaa35bc"
-      }
-    },
-    {
-      "ecosystem": "cargo",
       "name": "unic-langid",
       "version": "0.9.6",
       "kind": "dependency",
@@ -6865,30 +7021,6 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "a1249a628de3ad34b821ecb1001355bca3940bcb2f88558f1a8bd82e977f75b5"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "unic-ucd-ident",
-      "version": "0.9.0",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "e230a37c0381caa9219d67cf063aa3a375ffed5bf541a452db16e744bdab6987"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "unic-ucd-version",
-      "version": "0.9.0",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "96bd2f2237fe450fcd0a1d2f5f4e91711124f7857ba2e964247776ebeeb7b0c4"
       }
     },
     {
@@ -7050,13 +7182,13 @@
     {
       "ecosystem": "cargo",
       "name": "urlpattern",
-      "version": "0.3.0",
+      "version": "0.6.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "70acd30e3aa1450bc2eece896ce2ad0d178e9c079493819301573dae3c37ba6d"
+        "value": "df16f50ef4cc145211879a3867ba757076b25dfee812040dcb0658bd9ae7904b"
       }
     },
     {
@@ -7421,6 +7553,18 @@
     },
     {
       "ecosystem": "cargo",
+      "name": "web-time",
+      "version": "1.1.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "5a6580f308b1fad9207618087a65c04e7a10bc77e02c8e84e9b00dd4b12fa0bb"
+      }
+    },
+    {
+      "ecosystem": "cargo",
       "name": "web_atoms",
       "version": "0.2.6",
       "kind": "dependency",
@@ -7429,6 +7573,18 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "ba8b815c1b593dc0baf78dd0f4fc8fdb2de53198fb1163738093e9a311c33fb3"
+      }
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "web_atoms",
+      "version": "0.3.0",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": {
+        "algorithm": "SHA256",
+        "value": "7572660c8890448ba236b7376f27e389c6a7e1c70195622faced601f855c0ada"
       }
     },
     {
@@ -7458,13 +7614,13 @@
     {
       "ecosystem": "cargo",
       "name": "webview2-com",
-      "version": "0.38.2",
+      "version": "0.39.1",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "7130243a7a5b33c54a444e54842e6a9e133de08b5ad7b5861cd8ed9a6a5bc96a"
+        "value": "3f89fca7a704cee10dcb3654c1dbb8941d1783132f1917358af75bec37a7d7e6"
       }
     },
     {
@@ -7482,13 +7638,13 @@
     {
       "ecosystem": "cargo",
       "name": "webview2-com-sys",
-      "version": "0.38.2",
+      "version": "0.39.1",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "381336cfffd772377d291702245447a5251a2ffa5bad679c99e61bc48bacbf9c"
+        "value": "b3a07132775117d6065853d9d1178157b8c90e228de47129d6bce2c7edebedfb"
       }
     },
     {
@@ -7554,25 +7710,13 @@
     {
       "ecosystem": "cargo",
       "name": "window-vibrancy",
-      "version": "0.6.0",
+      "version": "0.8.1",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "d9bec5a31f3f9362f2258fd0e9c9dd61a9ca432e7306cc78c444258f0dce9a9c"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "windows",
-      "version": "0.61.3",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "9babd3a767a4c1aef6900409f85f5d53ce2544ccdfaa86dad48c91782c6d6893"
+        "value": "111e51caca442cafd9bab396628ac4d814880eaea4e63dfd76a12e9f342b5580"
       }
     },
     {
@@ -7590,18 +7734,6 @@
     {
       "ecosystem": "cargo",
       "name": "windows-collections",
-      "version": "0.2.0",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "3beeceb5e5cfd9eb1d76b381630e82c4241ccd0d27f1a39ed41b2760b255c5e8"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "windows-collections",
       "version": "0.3.2",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
@@ -7614,18 +7746,6 @@
     {
       "ecosystem": "cargo",
       "name": "windows-core",
-      "version": "0.61.2",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "c0fdd3ddb90610c7638aa2b3a3ab2904fb9e5cdbecc643ddb3647212781c4ae3"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "windows-core",
       "version": "0.62.2",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
@@ -7633,18 +7753,6 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "b8e83a14d34d0623b51dce9581199302a221863196a1dde71a7663a4c2be9deb"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "windows-future",
-      "version": "0.2.1",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "fc6a41e98427b19fe4b73c550f060b59fa592d7d686537eebf9385621bfbad8e"
       }
     },
     {
@@ -7686,18 +7794,6 @@
     {
       "ecosystem": "cargo",
       "name": "windows-link",
-      "version": "0.1.3",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "5e6ad25900d524eaabdbbb96d20b4311e1e7ae1699af4fb28c17ae66c80d798a"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "windows-link",
       "version": "0.2.1",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
@@ -7705,18 +7801,6 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "windows-numerics",
-      "version": "0.2.0",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "9150af68066c4c5c07ddc0ce30421554771e528bde427614c61038bc2c92c2b1"
       }
     },
     {
@@ -7734,18 +7818,6 @@
     {
       "ecosystem": "cargo",
       "name": "windows-result",
-      "version": "0.3.4",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "56f42bd332cc6c8eac5af113fc0c1fd6a8fd2aa08a0119358686e5160d0586c6"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "windows-result",
       "version": "0.4.1",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
@@ -7753,18 +7825,6 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "7781fa89eaf60850ac3d2da7af8e5242a5ea78d1a11c49bf2910bb5a73853eb5"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "windows-strings",
-      "version": "0.4.2",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "56e6c93f3a0c3b36176cb1327a4958a0353d5d166c2a35cb268ace15e91d3b57"
       }
     },
     {
@@ -7861,18 +7921,6 @@
       "checksum": {
         "algorithm": "SHA256",
         "value": "4945f9f551b88e0d65f3db0bc25c33b8acea4d9e41163edf90dcd0b19f9069f3"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "windows-threading",
-      "version": "0.1.0",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "b66463ad2e0ea3bbf808b7f1d371311c80e115c0b71d60efc142cafbcfb057a6"
       }
     },
     {
@@ -8190,18 +8238,6 @@
     {
       "ecosystem": "cargo",
       "name": "winnow",
-      "version": "0.7.15",
-      "kind": "dependency",
-      "licenseConcluded": "NOASSERTION",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "checksum": {
-        "algorithm": "SHA256",
-        "value": "df79d97927682d2fd8adb29682d1140b343be4ac0f08fd68b7765d9c059d3945"
-      }
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "winnow",
       "version": "1.0.4",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
@@ -8274,13 +8310,13 @@
     {
       "ecosystem": "cargo",
       "name": "wry",
-      "version": "0.55.1",
+      "version": "0.57.4",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "checksum": {
         "algorithm": "SHA256",
-        "value": "186f9871daa55fd9c016578b810d149de58367113db7fb72b462d2323ce19514"
+        "value": "2c7bdc0b007462dd8a6cdb598e131e6899efa7eec16afdab4ee94b33f344c705"
       }
     },
     {
@@ -9010,13 +9046,13 @@
     {
       "ecosystem": "npm",
       "name": "@oxc-project/types",
-      "version": "0.154.0",
+      "version": "0.156.0",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@oxc-project/types/-/types-0.154.0.tgz",
+      "source": "https://registry.npmjs.org/@oxc-project/types/-/types-0.156.0.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "2983941901652d647eb3840c57643d928dfc4d99bb11d3bced09bbaef64baa4ff079bb1efdc0e3b72c4a860ff8ee5d1bc826ecfe4e3a2d3f2a7383ca8c08a4cc"
+        "value": "d43bb2838f1374935dca1101f179f52f7e9b4fd3efe8652d94a8c7c4ecacf3191a17fad0ab75c913e6c0bab48afc0808cf998616c6fbedc9fd3dbdb4f9609273"
       }
     },
     {
@@ -9046,181 +9082,181 @@
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-android-arm-eabi",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-android-arm-eabi/-/binding-android-arm-eabi-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-android-arm-eabi/-/binding-android-arm-eabi-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "69647e5ca1fdfab5bb9b97d6abfe77eb4277987c9caf1fe8eb164cd834057499d331dc8feff5b3c4f8e1b4b6d559d2a8db2eb5dbfe14d5b5aa6f71d086217bbe"
+        "value": "b9b4c6fb82a589dbe2a318ce15db1d11ad85e8954665bf26d81c8952a43b7d8cd4793d5c127d7de0f39cb10d743ca1f8a7ffead18427e120776294aecdc03562"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-android-arm64",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-android-arm64/-/binding-android-arm64-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-android-arm64/-/binding-android-arm64-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "4225711e87e5e80f25414ed602d39463840c5595e8871c33ed6249a1e87c341114c8a7c890c44a858caaf1acffd51ca9362217ccd4ed892e8ac07cf47abc5845"
+        "value": "d976b5b7f25e1464d99f94dbce03e9a5c09fb45f2c0959d336fac8be849d71986817302e572d4bdf1c50510e2c7d60edc15ce0d6ee988b54774a526e811355d9"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-darwin-arm64",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-darwin-arm64/-/binding-darwin-arm64-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-darwin-arm64/-/binding-darwin-arm64-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "95340ecc7b81228a21de322be5720d4248cf184b86cbe0eccb499e5c3afa4a3b72d1bf7d918806878b810bff26257d53d240bc77a4b468f3f563e6c7921e9a07"
+        "value": "894cf0f47b2156fad6722f605578f1592eff33f21c2ef368ebbbeed9cff0f73281cf8848bcf462c5d529216fe209f86574b6aaf4447685e72c23d518e73d3fc8"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-darwin-x64",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-darwin-x64/-/binding-darwin-x64-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-darwin-x64/-/binding-darwin-x64-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "87230a1066ad8e60580acfd0e2c6c870bfc6aa9144aac5f7c1cf8761543ff39038af1735a3bacf9b80d4238195e24fe1d084dd7701521a9a90ba7235e065e34c"
+        "value": "5ee0c71736c512d665d101898bddbe7e61baeed7e7a75899f5539e0e4c1ab06c93ab6546dffe4f9c99ef02bf8c4f3161feb352709dd584df97a59cb21ac37b27"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-freebsd-x64",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-freebsd-x64/-/binding-freebsd-x64-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-freebsd-x64/-/binding-freebsd-x64-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "bb7ef519b5e8557ac480fdb43f0ce818d39d00ea80321ce8d7d273cd8f95e189a69c2f834cea2a75b32ef8efb9e1e98ce7d32293f51daed5a072e10329644f28"
+        "value": "30cf28a4b7ec2cad79a045c3cfa881734b776a1bbe7b0f63b009a16bea2f677de14b0620aa8ed89a94484ea1537d6ef103bd412c44378c9753b1a0a6841d5cf7"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-linux-arm-gnueabihf",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm-gnueabihf/-/binding-linux-arm-gnueabihf-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm-gnueabihf/-/binding-linux-arm-gnueabihf-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "06ac0ab1d6507fa12a556afc7efd8cac363302f399efe3581522444911acf3b7e4b1e121b344d4f535e04494e46684519314e2cf2120d4b2945df537ffbf2eaa"
+        "value": "27a1280968b2e519c54331eb2b21d75debd9f65ba441f1a99dc857ff31bf93f582da773d3bd5f24b526003c908f55c4c16080c6c23e3a6fecb72292b8977de87"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-linux-arm64-gnu",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "483f6463c334d3dc7feece7b67576051594fe7eb980602902b44e4af55885a782bb542664425b544914c63b40395ada48578668368b9228ecc52372664d67f29"
+        "value": "1c8905b8b17b09d0de922fb568264b2db2ead2193f3c79ed6fecf8fd8093a38ec96e4b130fa8c91042c8cfddad6113a60e6bccacda9432a062ef506424b0d1f8"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-linux-arm64-musl",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-musl/-/binding-linux-arm64-musl-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-musl/-/binding-linux-arm64-musl-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "049d822f5f4ceaeb967ac3209ea273831a08f8df9e57b6f403d3bdbcb578db2fa08ad0b8d5f35af0a1256aed6d1d5cee2d65f91b312ec4c3e100ed2d41740c92"
+        "value": "e28a9622d2cb62dec871e3a712509cb7c4f67a4e69ecf983ecb374e134494571a8e5fdc7b4a4e0187e8f8584452b80b620292afcb3145340553efbe500a866f2"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-linux-ppc64-gnu",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-linux-ppc64-gnu/-/binding-linux-ppc64-gnu-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-ppc64-gnu/-/binding-linux-ppc64-gnu-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "e3e2a5f1d68f57c3431da0fb99f09c735a5133e420eda6fc0f2326e451b95a8660bf88768b72853750b26d804d6d0aa6b989bb7ed24bbe6308d5e1d8276d92fd"
+        "value": "f80911972e52ac21209cf84645fb9bee9b9c0126040b67d3b31660ed509c9e8ce9036f969ff802632d6decbb894baeffc7226effb9e86012677035246f0830d8"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-linux-s390x-gnu",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-linux-s390x-gnu/-/binding-linux-s390x-gnu-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-s390x-gnu/-/binding-linux-s390x-gnu-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "57f87c78fab57ca0eb9ad14ccfac5c08ddc32afbaf311af0c03d6ad0f90179ea380e92bae1b89a2afa96195c6a09e60aa9e464ee013bfe228fc4b0a7d3c3bdec"
+        "value": "4ed835afdbd5ca432742b13f1b060ef6270ab578ae88c7d17bfc3be312647a856ebe1446f96b53e8b10c39fe7c625eb7c9defb9611f33bc639e51f020b75c02c"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-linux-x64-gnu",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "5b16a55f382b2d5a4a0bddf17e9689de0097516cde0abf854426c3543da6500cb82fa568de5355cf47a9504529c4f58990b35853033839222292fdfa389f662e"
+        "value": "c57d53b78a398d43266b4bc9b17a79791640f673aeca281bd9d28930ccd9466cccc4b60613d3da28a4aa1cfccfbd242033c64e11a7124d0c0341cc167e1d3199"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-linux-x64-musl",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "dc6ded9c0993a5d93d8cedc642dc875ea7850f64a579c7d3c2cfd8dccda69a3f67301c30b8b4f892eafcb1929ebbb10d5074a954eddc22c9b9039d8b1165b096"
+        "value": "e15565188e4ada4a1c899956de548df158c6dd35b9c9022501c7c27415cc8068c9c59965d7915ae287111d71ef215567c2589b0b0fcd41a8c9acd0e2aaaa628b"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-openharmony-arm64",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-openharmony-arm64/-/binding-openharmony-arm64-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-openharmony-arm64/-/binding-openharmony-arm64-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "ab2af95e2346c66db2b71d7bbefb5c27d9d79fabf58043444e2e74ddb271dce1b0675b52a278fb068b316cc6bfc5e01f4a5e624bd5fa2a31166172eeeafd4bed"
+        "value": "3c0a53b201f58cb62ecb2ded482cfd0def361aae6a5f08bbbc89956611334e05f50b8d79d02a7933665f2f7a4bbdb0af6c41cbd2825e0baa5dea9a1db6ff18e7"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-win32-arm64-msvc",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "a00e28e68d12db2075f7d6326170f3294bf5679e9173e9a03a3c26ed9fef27d67c8a08833d8be83ae0f2a3a83b00afd9685d3d9cf8432959c605c6073b5d465c"
+        "value": "2765e35a3c7f48ffb8c741f8afa773dd5cdbe5656483badee340e8f4aec7277b0adbfc5c999ad6c1a917952c1a32f3a4bebb8b2420f808bff7c2ab0847fb6182"
       }
     },
     {
       "ecosystem": "npm",
       "name": "@rolldown/binding-win32-x64-msvc",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "f6613de1b7f619951a47f7d449708ca41a1691cb6ee36d4c8b4391a66e33a9f6e48ca7a9ed1c733c56b97ad706b3987ed8a029a1604e03f84025affbb1a1a011"
+        "value": "5f0449c5142f92e12d4b484822ddbd42ba8f27e27330948d607270e1a7bf99ceae11aadf446d5c7b28381e699688174bfd809bea0ecde412db4af9912516191f"
       }
     },
     {
@@ -9490,13 +9526,13 @@
     {
       "ecosystem": "npm",
       "name": "@tauri-apps/api",
-      "version": "2.11.1",
+      "version": "2.12.5",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/@tauri-apps/api/-/api-2.11.1.tgz",
+      "source": "https://registry.npmjs.org/@tauri-apps/api/-/api-2.12.5.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "33614fb98343da6fb087985f5bd66949dc4c3dd109a2f3c15b0a07266c14a72b1360d1da3a4545378d7d9bf2b42c88236ffeca536bc182c51ea495ae8100af00"
+        "value": "1bd40832de5fcc40fe692e108552b7c351d62caa4b2301ff327a42afdcf5ba01841e74b63919aaacb91cd2e00b3a344ae2a5c9cbee188b0f0b0e5fca89c0b51e"
       }
     },
     {
@@ -10666,13 +10702,13 @@
     {
       "ecosystem": "npm",
       "name": "cross-spawn",
-      "version": "7.0.6",
+      "version": "7.1.1",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz",
+      "source": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.1.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "b95d903963f69d6ceccb668ca7c69189b862f5d9731791e0879487681f4e893184c834e2249cb1d2ecb9d505ddc966ed00736e6b85c9cd429c6b73b3294777bc"
+        "value": "e42d5fe4424f93a319709411996adfbfc4f9568fbd1ff38865338976b4c06659900de31d999c4c403e881c9324be6176e7749a8db0ef27c507272df18e3f6dc8"
       }
     },
     {
@@ -12653,6 +12689,18 @@
     },
     {
       "ecosystem": "npm",
+      "name": "postcss",
+      "version": "8.5.32",
+      "kind": "dependency",
+      "licenseConcluded": "NOASSERTION",
+      "source": "https://registry.npmjs.org/postcss/-/postcss-8.5.32.tgz",
+      "checksum": {
+        "algorithm": "SHA512",
+        "value": "2c994a08201414a3ae6718a951d630d4dcc821312c3dc832386f4b92f449bee2a3fdb4736ee458d00457bcbd29586a6c66f9fc8e4bbe2cc7a9d9e534b1e1e9f2"
+      }
+    },
+    {
+      "ecosystem": "npm",
       "name": "postcss-selector-parser",
       "version": "7.1.6",
       "kind": "dependency",
@@ -12798,13 +12846,13 @@
     {
       "ecosystem": "npm",
       "name": "rolldown",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/rolldown/-/rolldown-1.2.14.tgz",
+      "source": "https://registry.npmjs.org/rolldown/-/rolldown-1.2.18.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "7930534ea311eae1ca2e0714aa924ff27b730c8e95e0b600f277a000c04423b824815bce76bc7a56cbd2d989bef372a138f74b087589bb4c3b5101496611ca37"
+        "value": "0b5bae4f7511eb449286e09a3d0140019c9e7c909666500a074d8157706e3c4d91b387debd1425b442a814edad5795bdfde261539462795eaf263ddebae95f35"
       }
     },
     {
@@ -13254,13 +13302,13 @@
     {
       "ecosystem": "npm",
       "name": "vite",
-      "version": "8.3.4",
+      "version": "8.3.7",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/vite/-/vite-8.3.4.tgz",
+      "source": "https://registry.npmjs.org/vite/-/vite-8.3.7.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "21fb4b13ca6126174d44818d115e09082bdf35272865055f71768df1342ba2958626d38772efa2001f691dcb86be611bfe475dc342c17bf8d2f33b5d0bac5d89"
+        "value": "a3187474cc6b6b206bdf749c26fbc12761c14368dcd5306b5ca4763722ff309f563ee5f5f663760d75949b2c0a772c39445550068f219ad6f614c0b42c7ae79e"
       }
     },
     {
@@ -13446,13 +13494,13 @@
     {
       "ecosystem": "npm",
       "name": "ws",
-      "version": "8.22.0",
+      "version": "8.23.4",
       "kind": "dependency",
       "licenseConcluded": "NOASSERTION",
-      "source": "https://registry.npmjs.org/ws/-/ws-8.22.0.tgz",
+      "source": "https://registry.npmjs.org/ws/-/ws-8.23.4.tgz",
       "checksum": {
         "algorithm": "SHA512",
-        "value": "61d82073df3bf913b40275ad67fed6abd16d36f72b2f56ff44ed2e77d9968d43e00ebb00030412179d6c9b6866d57a1f6d4ff88e4a4612c2c5b1967153ed433a"
+        "value": "7c2bc15bde74b023d0771b7d867c4cbc135f12ea155feca85f8ec07c557596b3641f65156b9d5e93d338e0c6cd62a27cc8be9a901dc935dcd26068de0efdc333"
       }
     },
     {

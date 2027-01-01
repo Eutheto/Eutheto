@@ -6,6 +6,16 @@ The Rust core validates scenarios, translates supported Workforce requirements i
 
 > **Project status:** [Phases 00–05](docs/roadmap/README.md) established the reproducible core, isolated OR-Tools worker, independent verification, registered Workforce domain, and headless exports. [Phase 06](docs/roadmap/06-desktop-design-system-and-workforce-setup.md) setup passed its applicable native checkpoint and protected-main checks and integrated through [PR #59](https://github.com/Eutheto/Eutheto/pull/59). Active [Phase 07](docs/roadmap/07-workforce-solving-results-repair-and-export.md) development includes fourteen Required rule kinds, twelve authored preference kinds, native Optimize, accepted-result calendars/tables and summaries, explanations, reviewed manual changes/Repair, Alternatives/comparison, CSV/calendar exports and privacy-reviewed offline HTML/PDF reports. A debug desktop without the bundled worker truthfully reports Optimize unavailable. Bundled desktop PDF acceptance, final Phase07 manual acceptance, solver-naive and spoken native screen-reader QA, Seating, AI and signed releases remain incomplete or unverified.
 
+## Development and release checks
+
+Routine authorized edits and compatible dependency maintenance use engineering
+checks without a separate approval for each change. `just rust-advisories` scans
+all locked Rust dependencies and prints exact known development risks; new or
+changed findings fail. `just rust-advisories-release` and `just release-preflight`
+reject every unresolved advisory. Development success does not establish release
+eligibility, platform acceptance or the Workforce checkpoint. See the
+[dependency risk policy](docs/contributors/dependency-risk-policy.md).
+
 ## Product direction
 
 The public MVP is planned to include:

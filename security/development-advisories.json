@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2027-01-01",
+  "scope": "Development only. Exact known risks remain visible; release rejects every unresolved finding. This inventory is not a fresh full audit.",
+  "risks": [
+    {
+      "id": "RUSTSEC-2025-0141",
+      "classification": "unmaintained",
+      "package": {
+        "name": "bincode",
+        "version": "1.3.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b1f45e9417d87227c7a56d22e471c6206462cba514c7590c09aff4cf6d1ddcad"
+      },
+      "cvss": null,
+      "versions": {
+        "patched": [],
+        "unaffected": []
+      },
+      "owner": "Eutheto maintainer",
+      "exposure": "PDF worker transitive dependency; fixed template/closed World disallow external bibliography, YAML and syntax definitions. Lock paths alone do not prove call reachability.",
+      "remediation": "Remove or replace the affected Typst/transitive path and requalify output; no patched version currently listed.",
+      "source": "https://rustsec.org/advisories/RUSTSEC-2025-0141.html"
+    },
+    {
+      "id": "RUSTSEC-2024-0436",
+      "classification": "unmaintained",
+      "package": {
+        "name": "paste",
+        "version": "1.0.15",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "57c0d7b74b563b49d38dae00a0c37d4d6de9b432382b2892f0574ddcae73fd0a"
+      },
+      "cvss": null,
+      "versions": {
+        "patched": [],
+        "unaffected": []
+      },
+      "owner": "Eutheto maintainer",
+      "exposure": "PDF worker transitive dependency; fixed template/closed World disallow external bibliography, YAML and syntax definitions. Lock paths alone do not prove call reachability.",
+      "remediation": "Remove or replace the affected Typst/transitive path and requalify output; no patched version currently listed.",
+      "source": "https://rustsec.org/advisories/RUSTSEC-2024-0436.html"
+    },
+    {
+      "id": "RUSTSEC-2026-0206",
+      "classification": "unmaintained",
+      "package": {
+        "name": "rustybuzz",
+        "version": "0.20.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "fd3c7c96f8a08ee34eff8857b11b49b07d71d1c3f4e88f8a88d4c9e9f90b1702"
+      },
+      "cvss": null,
+      "versions": {
+        "patched": [],
+        "unaffected": []
+      },
+      "owner": "Eutheto maintainer",
+      "exposure": "Active PDF font parsing/shaping of reviewed embedded fonts; no safety claim. Closed World and font identities remain mandatory.",
+      "remediation": "Replace the affected Typst/font dependency path with a maintained implementation and qualify output; no patched version currently listed.",
+      "source": "https://rustsec.org/advisories/RUSTSEC-2026-0206.html"
+    },
+    {
+      "id": "RUSTSEC-2026-0192",
+      "classification": "unmaintained",
+      "package": {
+        "name": "ttf-parser",
+        "version": "0.25.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d2df906b07856748fa3f6e0ad0cbaa047052d4a7dd609e231c4f72cee8c36f31"
+      },
+      "cvss": null,
+      "versions": {
+        "patched": [],
+        "unaffected": []
+      },
+      "owner": "Eutheto maintainer",
+      "exposure": "Active PDF font parsing/shaping of reviewed embedded fonts; no safety claim. Closed World and font identities remain mandatory.",
+      "remediation": "Replace the affected Typst/font dependency path with a maintained implementation and qualify output; no patched version currently listed.",
+      "source": "https://rustsec.org/advisories/RUSTSEC-2026-0192.html"
+    },
+    {
+      "id": "RUSTSEC-2024-0449",
+      "classification": "unmaintained",
+      "package": {
+        "name": "unsafe-libyaml",
+        "version": "0.2.11",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "673aac59facbab8a9007c7f6108d11f63b603f7cabff99fabf650fea5c32b861"
+      },
+      "cvss": null,
+      "versions": {
+        "patched": [],
+        "unaffected": []
+      },
+      "owner": "Eutheto maintainer",
+      "exposure": "PDF worker transitive dependency; fixed template/closed World disallow external bibliography, YAML and syntax definitions. Lock paths alone do not prove call reachability.",
+      "remediation": "Remove or replace the affected Typst/transitive path and requalify output; no patched version currently listed.",
+      "source": "https://rustsec.org/advisories/RUSTSEC-2024-0449.html"
+    },
+    {
+      "id": "RUSTSEC-2024-0320",
+      "classification": "unmaintained",
+      "package": {
+        "name": "yaml-rust",
+        "version": "0.4.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "56c1936c4cc7a1c9ab21a1ebb602eb942ba868cbd44a99cb7cdc5892335e1c85"
+      },
+      "cvss": null,
+      "versions": {
+        "patched": [],
+        "unaffected": []
+      },
+      "owner": "Eutheto maintainer",
+      "exposure": "PDF worker transitive dependency; fixed template/closed World disallow external bibliography, YAML and syntax definitions. Lock paths alone do not prove call reachability.",
+      "remediation": "Remove or replace the affected Typst/transitive path and requalify output; no patched version currently listed.",
+      "source": "https://rustsec.org/advisories/RUSTSEC-2024-0320.html"
+    },
+    {
+      "id": "RUSTSEC-2026-0543",
+      "classification": "unmaintained",
+      "package": {
+        "name": "chrono",
+        "version": "0.4.45",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1aa79e62e7697b8e29b513a68abacf485adcd1fe8284a4316c5ae868e6633327"
+      },
+      "cvss": null,
+      "versions": {
+        "patched": [],
+        "unaffected": []
+      },
+      "owner": "Eutheto maintainer",
+      "exposure": "Lockfile-only optional serde_with dependency. Every workspace feature/target graph must still prove chrono inactive; proof failure blocks development.",
+      "remediation": "Remove stale lock entry through supported resolution or adopt a maintained dependency path; no patched version currently listed.",
+      "source": "https://rustsec.org/advisories/RUSTSEC-2026-0543.html"
+    },
+    {
+      "id": "RUSTSEC-2024-0370",
+      "classification": "unmaintained",
+      "package": {
+        "name": "proc-macro-error",
+        "version": "1.0.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "da25490ff9892aab3fcf7c36f08cfb902dd3e71ca0f9f9517bea02a73a5ce38c"
+      },
+      "cvss": null,
+      "versions": {
+        "patched": [],
+        "unaffected": []
+      },
+      "owner": "Eutheto maintainer",
+      "exposure": "Tauri/GTK macro or urlpattern Unicode transitive dependency; lockfile path is not an active-feature or function-level reachability proof.",
+      "remediation": "Replace the unmaintained macro/Unicode dependency through a compatible maintained parent; no patched version currently listed.",
+      "source": "https://rustsec.org/advisories/RUSTSEC-2024-0370.html"
+    },
+    {
+      "id": "RUSTSEC-2024-0429",
+      "classification": "unsound",
+      "package": {
+        "name": "glib",
+        "version": "0.18.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "233daaf6e83ae6a12a52055f568f9d7cf4671dabb78ff9560ab6da230ce00ee5"
+      },
+      "cvss": null,
+      "versions": {
+        "patched": [
+          ">=0.20.0"
+        ],
+        "unaffected": [
+          "<0.15.0"
+        ]
+      },
+      "owner": "Eutheto maintainer",
+      "exposure": "Linux Tauri/GTK runtime dependency; VariantStrIter unsoundness is a real safety concern. Complete current call-path absence is unproven; do not claim unreachable or release-safe.",
+      "remediation": "Upstream patch is glib >=0.20.0; current GTK3 family uses0.18 and requires a coordinated compatible platform change, not a lone lock bump.",
+      "source": "https://rustsec.org/advisories/RUSTSEC-2024-0429.html"
+    }
+  ]
+}

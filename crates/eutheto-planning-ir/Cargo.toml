@@ -13,8 +13,8 @@ workspace = true
 blake3 = "=1.8.7"
 eutheto-domain-ir = { path = "../eutheto-domain-ir" }
 eutheto-types = { path = "../eutheto-types" }
-serde = { version = "=1.0.229", features = ["derive"] }
-serde_json = "=1.0.154"
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
 
 [dev-dependencies]
 proptest = "=1.12.0"

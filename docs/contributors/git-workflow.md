@@ -123,13 +123,15 @@ These hooks are a convenience, not an enforcement boundary. CI is authoritative 
 
 ## Dependency updates
 
-Keep lockfiles committed and frozen outside an intentional dependency update. Dependency-update branches must preserve the exact Rust toolchain, Node/pnpm selection, flake lock, Cargo lock, pnpm lock, CI action SHAs, and generated evidence required by the roadmap.
+Routine compatible dependency maintenance within an authorized Eutheto task does not require separate approval for each package or version. Use a focused branch, inspect exact direct and transitive resolver changes, run affected canonical tests, and regenerate notices, the license inventory, and SBOM with `just licenses sbom`. Do not deliberately introduce known exploitable or unmaintained packages. New advisory/license exceptions and consequential architecture, public-contract or trust changes retain their owner review; see [routine work and owner decisions](../../AGENTS.md#routine-work-and-owner-decisions).
+
+Keep lockfiles committed and frozen outside an intentional dependency update. During an update, change only the intended pins and necessary resolved locks; keep the Rust toolchain, Node/pnpm selection, flake lock, unrelated Cargo/pnpm entries, and CI action SHAs unchanged unless they are explicitly in scope; keep required generated evidence aligned with the intended update. Preserve security and integrity checks; a dependency update does not authorize policy exceptions or waive release gates.
 
 Isolate a major Rust, Node, Tauri, OR-Tools, or schema migration as one independently reviewable major family. Do not combine major migrations into a rollup. New or changed JavaScript install scripts require explicit review and an allowlist rationale. Changes to cryptography, parsers or untrusted-input handling, credentials, updater/signing, worker protocol, or Tauri permissions require the designated ownership review.
 
 ## Push and pull request
 
-Before pushing, make the branch reviewable:
+A feature-branch push and PR may proceed within existing explicit task or standing authorization after validation; do not request that same authorization again. This does not authorize protected-branch writes, merging, release/signing, deployment, or saved-environment publication. Before pushing, make the branch reviewable:
 
 - each commit is focused and DCO-signed;
 - generated files have no unexplained drift;

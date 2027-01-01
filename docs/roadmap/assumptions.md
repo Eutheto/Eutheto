@@ -201,6 +201,20 @@ The approved maintenance set adopts libc 0.2.191, Tokio 1.53.3, Jiff 0.2.38, UUI
 
 Native Tauri 2.11.6 and dialog 2.7.3 accompany CLI 2.12.3. The approved maintenance decision retains API 2.11.1 because [Tauri requires the API and native crate to share a minor version](https://v2.tauri.app/develop/updating-dependencies/#sync-npm-packages-and-cargo-crates-versions). API 2.12.4 is deferred with any native 2.12 update. The [CLI 2.12.3 compatibility check](https://github.com/tauri-apps/tauri/blob/tauri-cli-v2.12.3/crates/tauri-cli/src/info/plugins.rs) pairs the API with the native crate; the CLI version itself is independent. No mismatch bypass is used.
 
+### Serde JSON security patch — 2027-01-01
+
+All direct `serde_json` pins move to 1.0.157 to resolve [RUSTSEC-2026-0650](https://rustsec.org/advisories/RUSTSEC-2026-0650.html). Cargo resolves both the root and nested import-fuzz locks to the same exact version and checksum; unrelated locked packages remain unchanged. The earlier dated maintenance records remain historical evidence.
+
+### Yanked Rust dependency patch maintenance — 2027-01-01
+
+The crates.io registry marks the locked `serde`, `serde_core`, and `serde_derive` 1.0.229, `pin-project-lite` 0.2.17, and `field-offset` 0.3.6 versions yanked. Exact compatible replacements are 1.0.230, 0.2.19 and 0.3.8 respectively. Cargo resolves the root and nested fuzz locks without changing unrelated package versions. The Tauri/Tao advisory is a separate migration decision; no development exception or release eligibility is granted here.
+
+### Aligned Tauri 2.12 maintenance — 2027-01-01
+
+The approved native/API minor upgrade resolves [RUSTSEC-2026-0717](https://rustsec.org/advisories/RUSTSEC-2026-0717.html) in the Linux/BSD non-Wayland display-handle path. The exact pinned family is Tauri 2.12.7, build/codegen/macros 2.7.6, runtime 2.12.4, runtime-wry 2.12.5, utils 2.10.4, Tao 0.37.3, Wry 0.57.4 and JavaScript API 2.12.5. The Tauri family MSRV 1.90 remains below pinned Rust 1.97.1. CLI 2.12.3 and dialog 2.7.3 are unchanged. The shipped API still has no public Channel disposal; its native callback deletion is retained for rejected/abandoned operations. Existing platform, permission, advisory and release gates remain in force. The older dated records are historical baselines.
+
+The owner approved replacing only the three exact existing desktop MPL-2.0 license allowances: cssparser 0.36.0 → 0.37.0, cssparser-macros 0.6.1 → 0.7.1 and selectors 0.36.1 → 0.38.0. Old/new CSS parser and macro license texts were byte-identical; selectors retains the same registry license and source headers. The separate cssparser 0.38.0 and selectors 0.41.0 lock entries are Android-only in the resolved graph and are not admitted by the five supported desktop target checks. No Android support, additional allowance, blanket license approval or release obligation change is implied. File-level notices and shipped-artifact review remain required.
+
 ## Complete direct crates.io ledger
 
 Values are maximum stable releases reported by `https://crates.io/api/v1/crates/<crate>` on the verification date. Exact Cargo pins/features/licenses/MSRV are Phase-0 decisions; role-specific adoption remains gated by the owning phase.
@@ -594,6 +608,12 @@ These verified findings supplement, but do not override, the direct inventory.
 - Canonical `just generate licenses sbom` regenerated the notices, inventory and SPDX SBOM; `just generate-check` passed all 55 generated products and the deterministic Workforce corpus checks. Generated SDK/frontend files are byte-identical. The inventory has exactly 21 added and 24 removed npm identities, with every retained record and all Cargo records unchanged. The existing `dependency:NOASSERTION` class decreases from 1,107 to 1,104; the reviewed dependency and 24 workspace license conclusions remain unchanged, with no new license exception. Protocol, fixture, architecture, contributor/static, CI-policy, DCO, advisory-policy fixtures and repository formatting checks passed. Live `pnpm audit --audit-level=high` reported no known vulnerabilities.
 - Live `just rust-advisories` passed the six exact maintenance dispositions and pinned `cargo deny` advisory, license, ban and source checks against the current upstream database. Existing exceptions and expiry guards remain unchanged. `Cargo.lock` and Rust sources are unchanged; full local `just check` was not invoked for this frontend maintenance scope. Full protected checks and exact-head native/browser/packaged CI remain required.
 - `just frontend-browser-install` succeeded in the pinned Nix container. `just frontend-browser-test` discovered 24 browser files but ran no tests: the downloaded Chromium shell requests `/lib64/ld-linux-x86-64.so.2`, unavailable in this Nix container, and launch fails with `ENOENT`. `chromiumSandbox: true` remains enabled. The required sandboxed macOS Chromium CI run, native/packaged checks and manual acceptance remain separate outstanding evidence.
+
+## Frontend advisory maintenance — 2027-01-01
+
+- The hosted Security scan on PR #112 identified high/critical findings in Vite, cross-spawn and ws. The compatible exact maintenance updates Vite 8.3.4 → 8.3.7, cross-spawn 7.0.6 → 7.1.1 and ws 8.22.0 → 8.23.4. New exact parent-scoped pnpm overrides pin Vite's required postcss 8.5.32 and rolldown 1.2.18, ESLint's cross-spawn and Vitest browser's ws; the resolver updates matching Rolldown platform bindings and Oxc types. Other postcss users retain their existing 8.5.30. No Tauri/Rust changes, broader dependency updates, license exceptions or lifecycle script admission are included.
+- Frozen pnpm 11.24.0 installation with scripts ignored passes its supply-chain checks. A fresh `pnpm audit --audit-level=high` reports zero high/critical, one low and seven moderate findings; these remaining findings are not suppressed. The unchanged Security workflow installed-package metadata and lifecycle checks pass. Independent package review covered the new exact dependency identities including uninstalled platform records; their metadata is MIT with no new install/lifecycle exception. This is not legal clearance or shipped-artifact qualification.
+- Historical pin records above retain their dates; the exact current pins and canonical generated notices, inventory and SPDX SBOM govern this maintenance revision. Browser/native/packaged hosted and manual acceptance remain separate gates.
 
 ## Revalidation triggers
 

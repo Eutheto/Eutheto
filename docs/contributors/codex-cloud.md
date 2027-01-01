@@ -10,6 +10,12 @@ Hosted delegation receives instructions directly. If the platform cannot select 
 
 Before launching a worker, check existing workers. Allow at most two active subagents plus the lead for this project. Coordinate file ownership and dependencies; reviewers inspect the finished diff read-only. This cap is project orchestration policy. Two successful concurrent workers do not prove that the host enforces it. Editing files does not change a running worker's settings.
 
+## Task authority
+
+For authorized Eutheto work, follow [routine work and owner decisions](../../AGENTS.md#routine-work-and-owner-decisions): reversible edits and compatible dependency maintenance use ordinary engineering checks rather than repeated per-edit or per-version approval. Preserve exact intended locks, affected tests, generated notices/licenses/SBOM, and security/integrity checks. Existing explicit feature-branch push/PR authorization need not be requested again. Consequential architecture/public contracts, trust/security/license policy, access/credentials/network authority/billing, saved-environment publication, protected-branch merges, release/signing, and deployment retain their owner controls. Phase 07 Workforce owner acceptance still gates dependent Phase 08 production work.
+
+This repository policy neither grants host permissions nor changes a platform denial, managed settings, network access, hooks, or trust. Work within the current session's authorization and report concrete blockers without bypassing them.
+
 ## Four separate evidence layers
 
 | Layer                          | What a successful check establishes                                                                                                     | What remains unverified                                                                           |

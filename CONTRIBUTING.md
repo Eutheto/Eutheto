@@ -6,9 +6,14 @@ Thank you for helping build `eutheto`.
 
 ## Current project state and authority
 
-`eutheto` has completed Phase 05's bounded Workforce core vertical slice and the maintainer's manual-testing pass. The registered Workforce pack supports its initial five Required rules, headless people CSV review/apply/undo, and independently verified CLI solving and JSON/CSV export. Phase 06 desktop design-system and Workforce setup work is now authorized. Workforce desktop editors, remaining rules and result/repair screens, Seating, AI, the updater, and a shippable desktop release remain unimplemented. Contributions must not imply that deferred behavior exists.
+`eutheto` is in Phase 07: Workforce solving, results, repair and exports are
+implemented with the acceptance limitations recorded in README and the roadmap.
+The owner's complete Workforce checkpoint and Phase 08 entry decision remain
+open. Routine development does not imply checkpoint or release acceptance.
 
-Work is dependency-gated rather than date-gated. The [roadmap index](docs/roadmap/README.md) defines phase order and repository-wide authority; the [active Phase 06 document](docs/roadmap/06-desktop-design-system-and-workforce-setup.md) defines the current scope, acceptance evidence, non-goals, and exit gate. A later phase may inform a contract, but its production feature cannot be implemented early. When sources conflict, use the authority order in [AGENTS.md](AGENTS.md):
+Work follows the [roadmap index](docs/roadmap/README.md) and
+[active Phase 07 scope](docs/roadmap/07-workforce-solving-results-repair-and-export.md).
+When sources conflict, use the authority order in [AGENTS.md](AGENTS.md):
 
 1. approved security and data-integrity ADRs;
 2. current schemas and conformance tests;
@@ -28,7 +33,7 @@ Change an authoritative source and its tests together rather than documenting ar
 
 Use short-lived branches and focused commits. A change is ready for review only when affected callers, tests, schemas, generated products, and documentation move together.
 
-For the remainder of Phase06 only, the user-authorized [temporary phase integration trial](docs/contributors/git-workflow.md#temporary-phase06-integration) is the bounded operating exception: package PRs target a protected phase branch, while final-main and manual gates remain intact. Its proposed ADR records the instruction without claiming formal governance approval.
+The former [temporary Phase 06 integration trial](docs/contributors/git-workflow.md#temporary-phase06-integration) is historical; Phase 06 has integrated into main. Its record does not authorize current PRs to target that old phase branch or waive protected-main and manual gates.
 
 ## Development commands
 
@@ -57,70 +62,42 @@ UI001 browser component checks are a separate, explicit surface: run `just front
 
 Report exactly what you ran and what it proved. A build does not prove product acceptance, a unit test does not prove packaging, and repository checks do not prove deferred product behavior.
 
-## Temporary Phase 07 maintenance dispositions
+## Routine engineering and dependency risk
 
-Owner **Phase07maintainer** approved only the six exact informational
-`unmaintained` notices below on **2026-11-26 at 06:38:18 UTC**. Review them on
-**2026-12-10 UTC**. This window expires at **2026-12-17 00:00 UTC exclusive**,
-with **no automatic renewal**. Chrono has a separate lockfile-only decision below. The separate
-Tauri/GTK review remains on hold and its November 30 guard still applies.
-[Maintainer decision](https://github.com/Eutheto/Eutheto/pull/103#issuecomment-7184628514). These are maintenance-risk dispositions, not vulnerability exemptions.
+Within an authorized Eutheto task, routine source edits, tests, fixes and compatible
+dependency maintenance do not require a separate permission question. Use a
+feature branch, preserve exact lockfiles and integrity, run affected tests, and
+regenerate required contracts, notices, license inventory and SBOM. Unknown
+licenses, unreviewed install scripts, new advisories and consequential trust,
+security, architecture or public-contract changes still require owner review.
+Do not deliberately introduce an exploitable or unmaintained package.
 
-| Locked package | Maintenance notice |
-| --- | --- |
-| bincode 1.3.3 | RUSTSEC-2025-0141 |
-| paste 1.0.15 | RUSTSEC-2024-0436 |
-| rustybuzz 0.20.1 | RUSTSEC-2026-0206 |
-| ttf-parser 0.25.1 | RUSTSEC-2026-0192 |
-| unsafe-libyaml 0.2.11 | RUSTSEC-2024-0449 |
-| yaml-rust 0.4.5 | RUSTSEC-2024-0320 |
+`just rust-advisories` is the development/PR path. It scans the whole lockfile with
+an unfiltered Cargo audit, logs every exact tracked finding and then enforces
+licenses, bans and sources. Its checked-in development risk inventory is not
+release approval. New IDs, changed package/source/version/checksum, classification,
+CVSS or affected-version ranges fail; scan/proof errors also fail. Chrono's
+all-features/all-targets absence proof remains mandatory. Runtime validation,
+worker confinement, font identity and closed PDF World limits remain unchanged.
 
-The accepted exposure is the closed PDF worker World, fixed report template and
-reviewed embedded fonts. No external XML, YAML, bibliography or syntax-definition
-input is admitted, including arbitrary font bytes. Font parsing and shaping remain
-active; retain existing embedded-font identity, closed World, unsupported-glyph,
-Unicode and layout checks. Font, parser or shaping source changes require renewed
-review including malformed-font robustness evidence. This accepts future
-maintenance risk, especially for the active font components; it does not prove
-their safety.
+`just rust-advisories-release` accepts no unresolved findings, including known
+maintenance risks. `just release-preflight` runs this strict gate before general
+checks and assembly; the protected release workflow already calls that entry.
+Unsigned development packages and CI test artifacts must not be distributed as
+release artifacts. License, source, integrity, signing and owner publication gates
+remain separate requirements.
 
-Re-review immediately for **any new advisory, dependency version or source change,
-World or template capability expansion, font change, or new parser reachability**.
-The owner must review these triggers before accepting the change; the automated
-gate checks dependency identity and advisory findings, not semantic reachability.
+The former November 30/December 17 advisory windows are not renewed. Their old
+ID-only ignores have been removed. Development instead tracks exact known risk
+without pretending it is patched; release permits no advisory exception. The
+six PDF records are informational maintenance issues, not six proven exploitable
+vulnerabilities. Glib's active unsoundness record is tracked separately and must
+not be described as maintenance-only or proven unreachable.
 
-Run `just rust-advisories` locally and in CI. Its mandatory Python precheck binds
-each exact package version, crates.io source and checksum, checks the current UTC
-date, then inspects an unfiltered `cargo audit --json --deny warnings` report.
-The six matching PDF `unmaintained` findings and the separately reviewed, inactive
-Chrono finding receive their respective dispositions;
-reclassification, missing notices, changed identities and new findings fail.
-The ignore-ID set is fixed to the six PDF notices plus the 17 existing GTK
-exceptions; adding an ignored advisory ID requires an explicit policy review.
-`cargo deny --locked check advisories licenses bans sources` runs only after that
-precheck passes. Direct `cargo deny` ignores advisory IDs alone and does not
-enforce these dispositions' expiry or package scope. `just rust-advisories-test`
-exercises the accepted deadline and rejection boundaries without network access.
-The maintainer separately approved RUSTSEC-2026-0543 only for the crates.io
-`chrono 0.4.45` lock entry with SHA-256
-`1aa79e62e7697b8e29b513a68abacf485adcd1fe8284a4316c5ae868e6633327`.
-It is an optional dependency of `serde_with`. Review on December 10 UTC.
-The disposition expires December 17, 2026 at 00:00 UTC exclusive. The canonical
-gate requires a successful locked forward Cargo tree over every workspace member,
-all workspace features and all target platforms, including normal, build and
-development edges. Any active Chrono package, failed graph proof, changed
-identity, or changed classification requires re-review. Continue scanning the
-unfiltered lockfile for new findings. Chrono is never added to the cargo-deny ignore list.
-
-Existing GTK exceptions retain their separate 2026-11-30 gate.
-
-Never suppress RUSTSEC-2026-0194, RUSTSEC-2026-0195, RUSTSEC-2026-0367,
-RUSTSEC-2026-0368 or RUSTSEC-2026-0369. Their quick-xml/zip remediation, a fresh
-official advisory database, license/source checks, regenerated notices/SBOM and
-affected packaged acceptance evidence remain necessary. Passing the maintenance
-precheck alone does not establish Phase 07 or release acceptance. After expiry,
-remove the affected dependencies or obtain a new explicit reviewed decision;
-changing the deadline is not routine dependency upkeep.
+See [the dependency risk policy](docs/contributors/dependency-risk-policy.md) for
+all identities, primary sources, exposure limitations and remediation constraints.
+This policy follows the owner's January 1, 2027 instruction to separate routine
+development from release eligibility. No dependency version changes accompany it.
 
 ## Architecture and security boundaries
 
