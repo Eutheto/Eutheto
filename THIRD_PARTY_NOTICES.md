@@ -747,24 +747,24 @@ This deterministic Phase-00 inventory is derived from `Cargo.lock`, `pnpm-lock.y
 | npm | `@keyv/serialize` | `1.1.1` | `NOASSERTION` | `https://registry.npmjs.org/@keyv/serialize/-/serialize-1.1.1.tgz` |
 | npm | `@lucide/vue` | `1.59.0` | `NOASSERTION` | `https://registry.npmjs.org/@lucide/vue/-/vue-1.59.0.tgz` |
 | npm | `@one-ini/wasm` | `0.2.1` | `NOASSERTION` | `https://registry.npmjs.org/@one-ini/wasm/-/wasm-0.2.1.tgz` |
-| npm | `@oxc-project/types` | `0.154.0` | `NOASSERTION` | `https://registry.npmjs.org/@oxc-project/types/-/types-0.154.0.tgz` |
+| npm | `@oxc-project/types` | `0.156.0` | `NOASSERTION` | `https://registry.npmjs.org/@oxc-project/types/-/types-0.156.0.tgz` |
 | npm | `@pinia/colada` | `1.4.8` | `NOASSERTION` | `https://registry.npmjs.org/@pinia/colada/-/colada-1.4.8.tgz` |
 | npm | `@polka/url` | `1.0.0-next.29` | `NOASSERTION` | `https://registry.npmjs.org/@polka/url/-/url-1.0.0-next.29.tgz` |
-| npm | `@rolldown/binding-android-arm-eabi` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-android-arm-eabi/-/binding-android-arm-eabi-1.2.14.tgz` |
-| npm | `@rolldown/binding-android-arm64` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-android-arm64/-/binding-android-arm64-1.2.14.tgz` |
-| npm | `@rolldown/binding-darwin-arm64` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-darwin-arm64/-/binding-darwin-arm64-1.2.14.tgz` |
-| npm | `@rolldown/binding-darwin-x64` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-darwin-x64/-/binding-darwin-x64-1.2.14.tgz` |
-| npm | `@rolldown/binding-freebsd-x64` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-freebsd-x64/-/binding-freebsd-x64-1.2.14.tgz` |
-| npm | `@rolldown/binding-linux-arm-gnueabihf` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-arm-gnueabihf/-/binding-linux-arm-gnueabihf-1.2.14.tgz` |
-| npm | `@rolldown/binding-linux-arm64-gnu` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-1.2.14.tgz` |
-| npm | `@rolldown/binding-linux-arm64-musl` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-arm64-musl/-/binding-linux-arm64-musl-1.2.14.tgz` |
-| npm | `@rolldown/binding-linux-ppc64-gnu` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-ppc64-gnu/-/binding-linux-ppc64-gnu-1.2.14.tgz` |
-| npm | `@rolldown/binding-linux-s390x-gnu` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-s390x-gnu/-/binding-linux-s390x-gnu-1.2.14.tgz` |
-| npm | `@rolldown/binding-linux-x64-gnu` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.2.14.tgz` |
-| npm | `@rolldown/binding-linux-x64-musl` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.2.14.tgz` |
-| npm | `@rolldown/binding-openharmony-arm64` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-openharmony-arm64/-/binding-openharmony-arm64-1.2.14.tgz` |
-| npm | `@rolldown/binding-win32-arm64-msvc` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-1.2.14.tgz` |
-| npm | `@rolldown/binding-win32-x64-msvc` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.2.14.tgz` |
+| npm | `@rolldown/binding-android-arm-eabi` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-android-arm-eabi/-/binding-android-arm-eabi-1.2.18.tgz` |
+| npm | `@rolldown/binding-android-arm64` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-android-arm64/-/binding-android-arm64-1.2.18.tgz` |
+| npm | `@rolldown/binding-darwin-arm64` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-darwin-arm64/-/binding-darwin-arm64-1.2.18.tgz` |
+| npm | `@rolldown/binding-darwin-x64` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-darwin-x64/-/binding-darwin-x64-1.2.18.tgz` |
+| npm | `@rolldown/binding-freebsd-x64` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-freebsd-x64/-/binding-freebsd-x64-1.2.18.tgz` |
+| npm | `@rolldown/binding-linux-arm-gnueabihf` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-arm-gnueabihf/-/binding-linux-arm-gnueabihf-1.2.18.tgz` |
+| npm | `@rolldown/binding-linux-arm64-gnu` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-1.2.18.tgz` |
+| npm | `@rolldown/binding-linux-arm64-musl` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-arm64-musl/-/binding-linux-arm64-musl-1.2.18.tgz` |
+| npm | `@rolldown/binding-linux-ppc64-gnu` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-ppc64-gnu/-/binding-linux-ppc64-gnu-1.2.18.tgz` |
+| npm | `@rolldown/binding-linux-s390x-gnu` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-s390x-gnu/-/binding-linux-s390x-gnu-1.2.18.tgz` |
+| npm | `@rolldown/binding-linux-x64-gnu` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.2.18.tgz` |
+| npm | `@rolldown/binding-linux-x64-musl` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.2.18.tgz` |
+| npm | `@rolldown/binding-openharmony-arm64` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-openharmony-arm64/-/binding-openharmony-arm64-1.2.18.tgz` |
+| npm | `@rolldown/binding-win32-arm64-msvc` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-1.2.18.tgz` |
+| npm | `@rolldown/binding-win32-x64-msvc` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.2.18.tgz` |
 | npm | `@rolldown/pluginutils` | `1.0.1` | `NOASSERTION` | `https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz` |
 | npm | `@swc/helpers` | `0.5.23` | `NOASSERTION` | `https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.23.tgz` |
 | npm | `@tailwindcss/node` | `4.3.3` | `NOASSERTION` | `https://registry.npmjs.org/@tailwindcss/node/-/node-4.3.3.tgz` |
@@ -885,7 +885,7 @@ This deterministic Phase-00 inventory is derived from `Cargo.lock`, `pnpm-lock.y
 | npm | `confbox` | `0.2.4` | `NOASSERTION` | `https://registry.npmjs.org/confbox/-/confbox-0.2.4.tgz` |
 | npm | `config-chain` | `1.1.13` | `NOASSERTION` | `https://registry.npmjs.org/config-chain/-/config-chain-1.1.13.tgz` |
 | npm | `convert-source-map` | `2.0.0` | `NOASSERTION` | `https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz` |
-| npm | `cross-spawn` | `7.0.6` | `NOASSERTION` | `https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz` |
+| npm | `cross-spawn` | `7.1.1` | `NOASSERTION` | `https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.1.tgz` |
 | npm | `cssesc` | `3.0.0` | `NOASSERTION` | `https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz` |
 | npm | `csstype` | `3.2.3` | `NOASSERTION` | `https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz` |
 | npm | `debug` | `4.4.3` | `NOASSERTION` | `https://registry.npmjs.org/debug/-/debug-4.4.3.tgz` |
@@ -1050,6 +1050,7 @@ This deterministic Phase-00 inventory is derived from `Cargo.lock`, `pnpm-lock.y
 | npm | `pngjs` | `7.0.0` | `NOASSERTION` | `https://registry.npmjs.org/pngjs/-/pngjs-7.0.0.tgz` |
 | npm | `possible-typed-array-names` | `1.1.0` | `NOASSERTION` | `https://registry.npmjs.org/possible-typed-array-names/-/possible-typed-array-names-1.1.0.tgz` |
 | npm | `postcss` | `8.5.30` | `NOASSERTION` | `https://registry.npmjs.org/postcss/-/postcss-8.5.30.tgz` |
+| npm | `postcss` | `8.5.32` | `NOASSERTION` | `https://registry.npmjs.org/postcss/-/postcss-8.5.32.tgz` |
 | npm | `postcss-selector-parser` | `7.1.6` | `NOASSERTION` | `https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-7.1.6.tgz` |
 | npm | `prelude-ls` | `1.2.1` | `NOASSERTION` | `https://registry.npmjs.org/prelude-ls/-/prelude-ls-1.2.1.tgz` |
 | npm | `prettier` | `3.9.10` | `NOASSERTION` | `https://registry.npmjs.org/prettier/-/prettier-3.9.10.tgz` |
@@ -1062,7 +1063,7 @@ This deterministic Phase-00 inventory is derived from `Cargo.lock`, `pnpm-lock.y
 | npm | `readdirp` | `5.1.1` | `NOASSERTION` | `https://registry.npmjs.org/readdirp/-/readdirp-5.1.1.tgz` |
 | npm | `regexp.prototype.flags` | `1.5.4` | `NOASSERTION` | `https://registry.npmjs.org/regexp.prototype.flags/-/regexp.prototype.flags-1.5.4.tgz` |
 | npm | `reka-ui` | `2.11.0` | `NOASSERTION` | `https://registry.npmjs.org/reka-ui/-/reka-ui-2.11.0.tgz` |
-| npm | `rolldown` | `1.2.14` | `NOASSERTION` | `https://registry.npmjs.org/rolldown/-/rolldown-1.2.14.tgz` |
+| npm | `rolldown` | `1.2.18` | `NOASSERTION` | `https://registry.npmjs.org/rolldown/-/rolldown-1.2.18.tgz` |
 | npm | `safe-regex-test` | `1.1.0` | `NOASSERTION` | `https://registry.npmjs.org/safe-regex-test/-/safe-regex-test-1.1.0.tgz` |
 | npm | `scule` | `1.3.0` | `NOASSERTION` | `https://registry.npmjs.org/scule/-/scule-1.3.0.tgz` |
 | npm | `semver` | `7.8.5` | `NOASSERTION` | `https://registry.npmjs.org/semver/-/semver-7.8.5.tgz` |
@@ -1100,7 +1101,7 @@ This deterministic Phase-00 inventory is derived from `Cargo.lock`, `pnpm-lock.y
 | npm | `unplugin-utils` | `0.3.2` | `NOASSERTION` | `https://registry.npmjs.org/unplugin-utils/-/unplugin-utils-0.3.2.tgz` |
 | npm | `uri-js` | `4.4.1` | `NOASSERTION` | `https://registry.npmjs.org/uri-js/-/uri-js-4.4.1.tgz` |
 | npm | `util-deprecate` | `1.0.2` | `NOASSERTION` | `https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz` |
-| npm | `vite` | `8.3.4` | `NOASSERTION` | `https://registry.npmjs.org/vite/-/vite-8.3.4.tgz` |
+| npm | `vite` | `8.3.7` | `NOASSERTION` | `https://registry.npmjs.org/vite/-/vite-8.3.7.tgz` |
 | npm | `vitest` | `5.0.5` | `NOASSERTION` | `https://registry.npmjs.org/vitest/-/vitest-5.0.5.tgz` |
 | npm | `vscode-uri` | `3.2.0` | `NOASSERTION` | `https://registry.npmjs.org/vscode-uri/-/vscode-uri-3.2.0.tgz` |
 | npm | `vue` | `3.5.44` | `NOASSERTION` | `https://registry.npmjs.org/vue/-/vue-3.5.44.tgz` |
@@ -1116,7 +1117,7 @@ This deterministic Phase-00 inventory is derived from `Cargo.lock`, `pnpm-lock.y
 | npm | `which-typed-array` | `1.1.22` | `NOASSERTION` | `https://registry.npmjs.org/which-typed-array/-/which-typed-array-1.1.22.tgz` |
 | npm | `why-is-node-running` | `3.2.1` | `NOASSERTION` | `https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-3.2.1.tgz` |
 | npm | `word-wrap` | `1.2.5` | `NOASSERTION` | `https://registry.npmjs.org/word-wrap/-/word-wrap-1.2.5.tgz` |
-| npm | `ws` | `8.22.0` | `NOASSERTION` | `https://registry.npmjs.org/ws/-/ws-8.22.0.tgz` |
+| npm | `ws` | `8.23.4` | `NOASSERTION` | `https://registry.npmjs.org/ws/-/ws-8.23.4.tgz` |
 | npm | `xml-name-validator` | `5.0.0` | `NOASSERTION` | `https://registry.npmjs.org/xml-name-validator/-/xml-name-validator-5.0.0.tgz` |
 | npm | `yocto-queue` | `0.1.0` | `NOASSERTION` | `https://registry.npmjs.org/yocto-queue/-/yocto-queue-0.1.0.tgz` |
 
@@ -1270,4 +1271,4 @@ License: `CC-BY-SA-3.0`
 
 0 reviewed asset group(s) have `NOASSERTION`: exact source bytes and attribution are recorded, but their license conclusion remains unresolved.
 
-1109 locked dependency package(s) have `NOASSERTION` because no exact conclusion is present in the reviewed static input. Generation records those unresolved facts rather than guessing. A Phase-11 release remains blocked until every shipped component has a reviewed conclusion, required attribution, and corresponding license text.
+1110 locked dependency package(s) have `NOASSERTION` because no exact conclusion is present in the reviewed static input. Generation records those unresolved facts rather than guessing. A Phase-11 release remains blocked until every shipped component has a reviewed conclusion, required attribution, and corresponding license text.
