@@ -1,13 +1,15 @@
 # Development dependency risks and strict release eligibility
 
 Checked January 1, 2027 against the linked upstream RustSec records and exact
-main lockfile identities. This is an explicit development risk inventory, not a
-claim that a fresh full audit passed or that these are all current findings.
+lockfile identities, and updated after the aligned Tauri 2.12 remediation.
+This is an explicit development risk inventory, not a release clearance or a
+skip of the required fresh full audit.
 
 The owner's January 1 instruction permits ordinary development with existing
 known risks visible, while release/public packaging retains strict gates. The
 old November 30 and December 17 windows are **not renewed**. All ID-only
-`deny.toml` suppressions are removed. No package or lockfile changed here.
+`deny.toml` suppressions are removed. The initial risk-policy change did not change packages
+or lockfiles; the subsequent remediation removed five tracked UNIC risks.
 
 ## Commands and enforcement
 
@@ -49,13 +51,8 @@ proceed under ordinary engineering checks; it does not authorize adding a risk.
 | chrono 0.4.45 | [RUSTSEC-2026-0543](https://rustsec.org/advisories/RUSTSEC-2026-0543.html) | unmaintained |
 | proc-macro-error 1.0.4 | [RUSTSEC-2024-0370](https://rustsec.org/advisories/RUSTSEC-2024-0370.html) | unmaintained |
 | glib 0.18.5 | [RUSTSEC-2024-0429](https://rustsec.org/advisories/RUSTSEC-2024-0429.html) | unsound |
-| unic-char-range 0.9.0 | [RUSTSEC-2025-0075](https://rustsec.org/advisories/RUSTSEC-2025-0075.html) | unmaintained |
-| unic-common 0.9.0 | [RUSTSEC-2025-0080](https://rustsec.org/advisories/RUSTSEC-2025-0080.html) | unmaintained |
-| unic-char-property 0.9.0 | [RUSTSEC-2025-0081](https://rustsec.org/advisories/RUSTSEC-2025-0081.html) | unmaintained |
-| unic-ucd-version 0.9.0 | [RUSTSEC-2025-0098](https://rustsec.org/advisories/RUSTSEC-2025-0098.html) | unmaintained |
-| unic-ucd-ident 0.9.0 | [RUSTSEC-2025-0100](https://rustsec.org/advisories/RUSTSEC-2025-0100.html) | unmaintained |
 
-All thirteen unmaintained records have no patched version listed upstream and no
+All eight unmaintained records have no patched version listed upstream and no
 CVSS score. That is maintenance risk, not proof of safety or a quantified low
 severity. Replacements require compatible consumer work; no versioned drop-in
 fix is established by this policy. The PDF font parser and shaper remain active.
@@ -80,8 +77,11 @@ Ten former GTK maintenance records RUSTSEC-2024-0411 through RUSTSEC-2024-0420
 are withdrawn and are excluded from the development allowance. For example,
 [GTK's record](https://rustsec.org/advisories/RUSTSEC-2024-0415.html) records the
 resumed maintenance. Reactivation would be a new unapproved finding. The separate
-proc-macro-error and UNIC records in the table remain active; urlpattern's UNIC
-calls are real dependency use, not an absence-of-reachability proof.
+proc-macro-error record in the table remains active. The aligned Tauri 2.12
+update removes all five previously tracked UNIC packages (RUSTSEC-2025-0075,
+0080, 0081, 0098 and 0100) from both Rust lockfiles and resolves
+RUSTSEC-2026-0717 with tao 0.37.3. The fresh unfiltered audit finds none of
+those six advisories; any reappearance requires new review.
 
 ## Tracking and limits
 

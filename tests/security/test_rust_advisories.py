@@ -44,7 +44,7 @@ class AdvisoryGateTests(unittest.TestCase):
                                  self.lock, self.risks, development)
 
     def test_exact_development_findings_pass_without_a_calendar_extension(self):
-        self.assertEqual(len(self.check()), 14)
+        self.assertEqual(len(self.check()), 9)
         self.assertEqual(len(self.report["warnings"]["unsound"]), 1)
         self.assertEqual(self.report["warnings"]["unsound"][0]["advisory"]["id"], "RUSTSEC-2024-0429")
 
@@ -101,6 +101,8 @@ class AdvisoryGateTests(unittest.TestCase):
     def test_new_protected_reactivated_and_non_advisory_findings_fail(self):
         for advisory_id in ("RUSTSEC-2099-0001", "RUSTSEC-2026-0194", "RUSTSEC-2026-0195",
                             "RUSTSEC-2026-0367", "RUSTSEC-2026-0368", "RUSTSEC-2026-0369",
+                            "RUSTSEC-2025-0075", "RUSTSEC-2025-0080", "RUSTSEC-2025-0081",
+                            "RUSTSEC-2025-0098", "RUSTSEC-2025-0100", "RUSTSEC-2026-0717",
                             *[f"RUSTSEC-2024-{n:04d}" for n in range(411, 421)], None):
             report = deepcopy(self.report)
             report["warnings"]["notice"] = [{"advisory": {"id": advisory_id}}]
@@ -218,7 +220,7 @@ class AdvisoryGateTests(unittest.TestCase):
                 result = subprocess.run(["just", recipe], cwd=root, env=env, capture_output=True, text=True)
                 self.assertEqual(result.returncode == 0, expected == 0, result.stdout + result.stderr)
                 if expected == 0:
-                    self.assertEqual(result.stdout.count("KNOWN DEVELOPMENT RISK:"), 14)
+                    self.assertEqual(result.stdout.count("KNOWN DEVELOPMENT RISK:"), 9)
                     self.assertIn("NOT release eligible", result.stdout)
                     self.assertIn("check licenses bans sources", (root / "deny-called").read_text())
                 else:

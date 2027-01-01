@@ -472,17 +472,23 @@ fn stored_and_dormant_occurrence_owners_cannot_replace_prior_identity() -> Resul
 
 #[test]
 fn generated_date_membership_differs_from_stored_instant_membership_at_midnight_fold() -> Result {
-    let mut document =
-        november(json!({"kind":"elapsedDuration","startTime":"00:30:00","durationMinutes":60}))?;
+    // Reuse the historical Havana fold covered by local_midnight_honors_overlap_policy.
+    let mut document = day(
+        "2020-11-01",
+        "2020-11-01T05:00:00Z",
+        "2020-11-02T05:00:00Z",
+        json!({"kind":"elapsedDuration","startTime":"00:30:00","durationMinutes":60}),
+    )?;
     document.settings.time_zone = "America/Havana".parse()?;
-    document.settings.horizon.start = "2026-11-01T05:00:00Z".parse()?;
+    template(&mut document)?["recurrence"]["effectiveRange"] =
+        json!({"startDate":"2020-11-01","endDateExclusive":"2020-11-02"});
     document.settings.overlap_policy = OverlapPolicy::Earlier;
     let generated = resolve_shifts(&document, &CancellationToken::new())?;
     assert_eq!(
         generated[0].interval.starts_at.instant,
-        "2026-11-01T04:30:00Z".parse()?
+        "2020-11-01T04:30:00Z".parse()?
     );
-    assert_eq!(generated[0].reporting_date.to_string(), "2026-11-01");
+    assert_eq!(generated[0].reporting_date.to_string(), "2020-11-01");
     assert_eq!(preview(&document, &document)?.after, generated);
     let mut manual = fixture()?
         .domain

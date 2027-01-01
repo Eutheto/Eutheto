@@ -2,7 +2,7 @@
   "format": "eutheto/workforce-corpus-expectations",
   "schemaVersion": 1,
   "corpusVersion": 2,
-  "generatorSourceSha256": "0f87a170e103b493f4ec8ddc7358b799a50795b802642f0c36d3156c8a661aa0",
+  "generatorSourceSha256": "0b275f63729a7f8de0a546e79de986b2475695e28e7fad1208382073f9bef947",
   "cases": [
     {
       "inputSha256": "34b522ada47de3fc046afd77fba50d7e49d04fa71aba6a3173166cab60099ffe",
