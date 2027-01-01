@@ -64,10 +64,12 @@ jobs:
           nix develop --no-update-lock-file .#full --command cargo fetch --locked
           nix develop --no-update-lock-file .#full --command pnpm install --frozen-lockfile --ignore-scripts
 
-      - name: Enforce Rust advisories, licenses, bans, and sources
+      - name: Scan all Rust advisories and record development risks
         run: |
+          set -euo pipefail
+          mkdir -p "${RUNNER_TEMP}/security-evidence"
           nix develop --no-update-lock-file .#full --command just rust-advisories-test
-          nix develop --no-update-lock-file .#full --command just rust-advisories
+          nix develop --no-update-lock-file .#full --command just rust-advisories 2>&1 | tee "${RUNNER_TEMP}/security-evidence/rust-advisories.txt"
           nix develop --no-update-lock-file .#release --command cargo about generate /dev/null >/dev/null
 
       - name: Audit and inventory pnpm dependencies

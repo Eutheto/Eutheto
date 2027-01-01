@@ -28,8 +28,9 @@ On a native platform route, first satisfy that platform's documented prerequisit
 | --- | --- |
 | `just bootstrap` | Explicit first-checkout entry point; installs the locked Rust and pnpm dependency graphs. |
 | `just install` | Fetches Cargo dependencies with `--locked` and installs pnpm dependencies with `--frozen-lockfile`. |
-| `just rust-advisories` | Enforces UTC exception expiry and exact Phase 07 maintenance scope against raw audit findings, then checks locked Cargo advisories, licenses, bans and sources. See the [maintenance policy](../../CONTRIBUTING.md#temporary-phase-07-maintenance-dispositions). |
-| `just rust-advisories-test` | Runs offline regression tests for expiry, exact package/source identity and rejection of vulnerability exemptions. |
+| `just rust-advisories` | Scans unfiltered locked Rust advisories, logs exact tracked development risks, rejects new/changed findings, then enforces licenses, bans and sources. See the [risk policy](dependency-risk-policy.md). |
+| `just rust-advisories-release` | Rejects every unresolved advisory, then enforces licenses, bans and sources for release/public distribution. |
+| `just rust-advisories-test` | Runs offline development/release and negative identity, classification, scan and reachability regressions; controlled scan fixtures are not a live audit. |
 | `just generate` | Delegates deterministic checked-in artifact generation to `cargo xtask generate`. |
 | `just generate-check` | Rejects drift between authoritative inputs and checked-in generated artifacts. |
 | `just protocol-check` | Verifies the versioned worker-protocol assets through `xtask`. |
@@ -94,7 +95,7 @@ The Nix build is available on x86_64 Linux and x86_64/aarch64 macOS; the equival
 | --- | --- |
 | `just licenses` | Explicitly regenerates and validates the Phase-00 Cargo and pnpm license inventory and notices through `xtask`. |
 | `just sbom` | Explicitly regenerates the Phase-00 Cargo and pnpm SBOM outputs through `xtask`. |
-| `just release-preflight` | Runs the complete Phase-00 check, verifies that tracked release inputs are clean, then fails at release-manifest assembly until the Phase-11 public identity, artifact, and signing gates are resolved. |
+| `just release-preflight` | Runs strict advisory policy and the complete check, verifies that tracked release inputs are clean, then fails at release-manifest assembly until the Phase-11 public identity, artifact, and signing gates are resolved. |
 
 Successful `just licenses` or `just sbom` runs prove that the current Phase-00 workspace inventory was regenerated; they do not approve a future solver bundle or release artifact. The non-mutating `just check` path validates these existing outputs through `generate-check` instead. `release-preflight` is intentionally not a successful release command in Phase 00.
 

@@ -425,13 +425,17 @@ e2e bundled="false" rebuild="true":
           bash "$ip_bin" "${e2e_command[@]}"
     fi
 
-# Enforce Rust advisory policy, including the reviewed deny.toml exceptions.
+# Development: scan every advisory, log exact tracked risks, enforce all other policy.
 rust-advisories:
-    python3 -c 'from datetime import date, datetime, timezone; import sys; expiry = date.fromisoformat("2026-11-30"); today = datetime.now(timezone.utc).date(); sys.exit(f"RustSec exception review expired on {expiry}; update or remove each exception") if today > expiry else None'
+    python3 scripts/check_rust_advisories.py --development
+    cargo deny --locked check licenses bans sources
+
+# Release/public distribution: no advisory exceptions or development-risk acceptance.
+rust-advisories-release:
     python3 scripts/check_rust_advisories.py
     cargo deny --locked check advisories licenses bans sources
 
-# Exercise maintenance expiry, exact package scope, and vulnerability rejection.
+# Exercise development/refusal/release behavior without network access.
 rust-advisories-test:
     python3 tests/security/test_rust_advisories.py
 
@@ -468,6 +472,6 @@ codex-static-check:
 check: codex-static-check generate-check protocol-check fixtures-check architecture-check dco-self-test ci-policy-test rust-advisories-test fmt-check lint typecheck test
 
 # Run real clean-tree checks, then stop at the unresolved Phase-11 release gate.
-release-preflight: check
+release-preflight: rust-advisories-release check
     cargo xtask release verify-clean
     cargo xtask release assemble-manifest

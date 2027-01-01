@@ -66,7 +66,7 @@ class StaticChecks(unittest.TestCase):
                         + 'developer_instructions = ""\n')
         self.assertTrue(check_static.validate(self.root))
 
-    def test_removed_cap_security_and_handoff_fail(self):
+    def test_removed_cap_owner_routine_authority_and_handoff_fail(self):
         for directive in check_static.POLICY:
             with self.subTest(directive=directive):
                 path = self.root / ".codex/agents/implementation.toml"
@@ -76,6 +76,17 @@ class StaticChecks(unittest.TestCase):
                 path.write_text(original)
         self.replace_role("gpt-6.1-sol/high implementation worker", "worker", "planning")
         self.assertTrue(check_static.validate(self.root))
+
+    def test_obsolete_blanket_approval_restrictions_fail(self):
+        path = self.root / ".codex/agents/implementation.toml"
+        original = path.read_text()
+        for directive in check_static.OBSOLETE_BLANKET_POLICY:
+            with self.subTest(directive=directive):
+                path.write_text(original.replace('\n"""', f'\n{directive}\n"""'))
+                self.assertTrue(any("obsolete blanket restriction" in error
+                                    for error in check_static.validate(self.root)))
+        path.write_text(original)
+        self.assertEqual(check_static.validate(self.root), [])
 
     def test_each_pinned_input_missing_or_changed_fails(self):
         for relative in check_static.INPUTS:

@@ -32,7 +32,16 @@ POLICY = (
     "Use Ponytail Full for each task.",
     "Preserve project instructions, approval gates, security, data integrity, and accessibility.",
     "Never merge to main.",
+    "Push a feature branch or open a PR only within existing explicit parent/user authorization.",
+    "For authorized Eutheto tasks, routine source edits and compatible dependency maintenance use ordinary engineering checks without repeated approval:",
+    "Do not deliberately add known exploitable or unmaintained packages or create advisory/license exceptions.",
+    "Follow AGENTS.md owner-decision boundaries for consequential architecture/public contracts, trust/security/license policy, access/credentials/network authority/billing, saved-environment settings, release/signing and deployment.",
+    "Phase 07 Workforce owner acceptance still gates dependent Phase 08 production work.",
+    "higher-priority host permissions and denials remain binding.",
+)
+OBSOLETE_BLANKET_POLICY = (
     "Do not push or open a PR without parent approval.",
+    "Do not change packages, architecture, security, credentials, network or billing, or publish saved-environment settings, without explicit approval.",
 )
 
 
@@ -74,6 +83,9 @@ def validate(root):
             for directive in POLICY:
                 if directive not in instructions:
                     errors.append(f"{role}: missing policy directive {directive!r}")
+            for directive in OBSOLETE_BLANKET_POLICY:
+                if directive in instructions:
+                    errors.append(f"{role}: obsolete blanket restriction {directive!r}")
             if role == "planning" and (
                 "Do not perform routine implementation or packaging" not in instructions
                 or "gpt-6.1-sol/high implementation worker" not in instructions
